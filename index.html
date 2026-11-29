@@ -424,158 +424,103 @@
         </div>
       </div>
     </section>
-       <!-- ===================== PRICING ===================== -->
-    <section class="pricing" id="pricing">
+      <!-- ===================== PRICING ===================== -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
       <div class="container">
-
-        <header class="section-head section-head--center reveal">
-          <p class="section-eyebrow">Transparent pricing</p>
-          <h2 class="section-title">Clear packages. No hidden charges.</h2>
-          <p class="section-lead">
-            We build your website for you — not a DIY builder. Prices below are starting
-            points; your final quote depends on the pages and features you need. Every
-            quote is written, itemised, and shared before we start.
+        <header class="section-head section-head--center">
+          <p class="eyebrow">
+            <span class="eyebrow-dot eyebrow-dot--orange" aria-hidden="true"></span>
+            Website Design Pricing
           </p>
+          <h2 id="pricing-title">Clear packages. <span class="text-highlight">No hidden charges.</span></h2>
+          <p class="section-lede">Not a DIY website maker — we build it for you, tailored on a free call.</p>
         </header>
 
-        <div class="pricing__grid">
-
-          <!-- STARTER -->
-          <article class="price-card reveal" data-delay="1">
-            <div class="price-card__head">
-              <h3 class="price-card__name">Starter Website</h3>
-              <p class="price-card__tagline">For new businesses getting online.</p>
+        <div class="pricing-grid">
+          
+          <!-- Starter Plan -->
+          <div class="pricing-card reveal">
+            <div class="pricing-badge">For new businesses</div>
+            <h3 class="pricing-name">Starter</h3>
+            <div class="pricing-price-wrap">
+              <span class="price-original">₹4,999</span>
+              <span class="price-current">₹3,999<span class="price-asterisk">*</span></span>
+              <span class="price-discount">₹1,000 off</span>
             </div>
-            <div class="price-card__price">
-              <span class="price-card__currency">₹</span>
-              <span class="price-card__amount">3,999</span>
-            </div>
-            <ul class="price-card__features" role="list">
-              <li>1–3 clean, mobile-responsive pages</li>
-              <li>Contact form</li>
-              <li>Basic SEO setup</li>
-              <li>WhatsApp integration</li>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Mobile-friendly website</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> SEO-ready structure</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> 1 business email ID</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> 24/7 support (phone / email / chat)</li>
             </ul>
-            <a href="#contact" class="btn btn--primary price-card__cta"
-               data-service="Starter Website">
-              Get Started
-              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <p class="price-card__note">Delivery: ~5 working days</p>
-          </article>
+            <div class="pricing-cta">
+              <a href="#contact" class="btn btn-outline-dark btn-full price-card__cta" data-service="Starter Website">Choose Starter <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
 
-          <!-- BUSINESS (Popular) -->
-          <article class="price-card price-card--popular reveal" data-delay="2">
-            <span class="price-card__badge">Most Popular</span>
-            <div class="price-card__head">
-              <h3 class="price-card__name">Business Website</h3>
-              <p class="price-card__tagline">For growing businesses that need a real presence.</p>
+          <!-- Business Plan (Most Popular) -->
+          <div class="pricing-card pricing-card--popular reveal">
+            <div class="pricing-badge pricing-badge--popular">Most popular</div>
+            <h3 class="pricing-name">Business</h3>
+            <div class="pricing-price-wrap">
+              <span class="price-original">₹8,499</span>
+              <span class="price-current">₹6,999<span class="price-asterisk">*</span></span>
+              <span class="price-discount">₹1,500 off</span>
             </div>
-            <div class="price-card__price">
-              <span class="price-card__currency">₹</span>
-              <span class="price-card__amount">6,999</span>
-            </div>
-            <ul class="price-card__features" role="list">
-              <li>Up to 5 professionally designed pages</li>
-              <li>Social media integration</li>
-              <li>WhatsApp integration</li>
-              <li>Contact form</li>
-              <li>Basic SEO foundation</li>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> 5-page responsive website</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Social media integration</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Live chat integration</li>
             </ul>
-            <a href="#contact" class="btn btn--primary price-card__cta"
-               data-service="Business Website">
-              Get Started
-              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <p class="price-card__note">Delivery: 7–10 working days</p>
-          </article>
+            <a href="#contact" class="btn btn-outline-dark btn-full price-card__cta" data-service="Business Website">
+  Choose Business <i class="fas fa-arrow-right" aria-hidden="true"></i>
+</a>
+            
+          </div>
 
-          <!-- E-COMMERCE -->
-          <article class="price-card reveal" data-delay="3">
-            <div class="price-card__head">
-              <h3 class="price-card__name">E-commerce Website</h3>
-              <p class="price-card__tagline">For shops ready to sell online.</p>
+          <!-- E-Commerce Plan -->
+          <div class="pricing-card reveal">
+            <div class="pricing-badge">Sell online</div>
+            <h3 class="pricing-name">E-Commerce</h3>
+            <div class="pricing-price-wrap">
+              <span class="price-original">₹14,999</span>
+              <span class="price-current">₹12,999<span class="price-asterisk">*</span></span>
+              <span class="price-discount">₹2,000 off</span>
             </div>
-            <div class="price-card__price">
-              <span class="price-card__currency">₹</span>
-              <span class="price-card__amount">12,999</span>
-            </div>
-            <ul class="price-card__features" role="list">
-              <li>WooCommerce store</li>
-              <li>Up to 20 products set up</li>
-              <li>Cart &amp; checkout</li>
-              <li>Payment gateway integration</li>
-              <li>Order management</li>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Unlimited product listing</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Payment gateway integration</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Social media & live chat integration</li>
             </ul>
-            <a href="#contact" class="btn btn--primary price-card__cta"
-               data-service="E-commerce Website">
-              Get Started
-              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <p class="price-card__note">Delivery: 10–14 working days</p>
-          </article>
+            <div class="pricing-cta">
+              <a href="#contact" class="btn btn-outline-dark btn-full price-card__cta" data-service="E-commerce Website">Choose E-Commerce <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
 
-          <!-- CUSTOM APP (Starting) -->
-          <article class="price-card price-card--custom reveal" data-delay="4">
-            <div class="price-card__head">
-              <h3 class="price-card__name">Custom Web Application</h3>
-              <p class="price-card__tagline">For bespoke tools and business logic.</p>
+          <!-- Mobile App Plan -->
+          <div class="pricing-card reveal">
+            <div class="pricing-badge">Bundle</div>
+            <h3 class="pricing-name">Mobile App(Android & ios) + Website</h3>
+            <div class="pricing-price-wrap">
+              <span class="price-original price-prefix">from</span>
+              <span class="price-current">₹99,999<span class="price-asterisk">*</span></span>
             </div>
-            <div class="price-card__price price-card__price--from">
-              <span class="price-card__from">Starting</span>
-              <span class="price-card__currency">₹</span>
-              <span class="price-card__amount">25,000</span>
-            </div>
-            <ul class="price-card__features" role="list">
-              <li>Custom functionality &amp; business logic</li>
-              <li>Database design &amp; setup</li>
-              <li>API development &amp; integrations</li>
-              <li>Authentication &amp; user roles</li>
-              <li>Admin dashboard</li>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i> Android & iOS app</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Admin panel with dashboard</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Push notifications</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Payment gateway integration</li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> Play Store & App Store publishing</li>
             </ul>
-            <a href="#contact" class="btn btn--ghost price-card__cta"
-               data-service="Custom Web Application">
-              Request a Quote
-              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <p class="price-card__note">Scope-based — quoted after a free call</p>
-          </article>
+            <div class="pricing-cta">
+              <a href="#contact" class="btn btn-outline-dark btn-full price-card__cta" data-service="Mobile App Development">Choose Mobile App <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
 
         </div>
-
-        <!-- Comparison / fine print strip -->
-        <div class="pricing__notes reveal">
-          <div class="pricing__note-item">
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M4 8.5l2.5 2.5L12 5.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <p><strong>Every plan includes:</strong> responsive build, basic SEO setup, WhatsApp integration, and 30-day post-launch support.</p>
-          </div>
-          <div class="pricing__note-item">
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="6.5" stroke="#64748B" stroke-width="1.5"/>
-              <path d="M8 5v3.5l2 1.5" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-            <p><strong>Not included in base prices:</strong> domain, hosting, premium plugins, third-party API fees, and applicable taxes. These are listed transparently in your quote.</p>
-          </div>
-          <div class="pricing__note-item">
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8h10M9 4l4 4-4 4" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <p><strong>Need something custom?</strong> Prices are starting points. Larger scopes, extra pages, integrations or content help are quoted after a short discovery call — always in writing, always before we begin.</p>
-          </div>
-        </div>
-
       </div>
     </section>
+
        <!-- ===================== PORTFOLIO ===================== -->
     <section class="portfolio" id="portfolio">
       <div class="container">
