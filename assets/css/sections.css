@@ -773,7 +773,7 @@ h1.reveal, h2.reveal {
 .section-head--center .eyebrow-dot--blue {
   background: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-ring);
-  animation: pulse-blue 2.4s var(--ease) infinite;
+  animation: pulse-blue 2.4s ease infinite;
 }
 @keyframes pulse-blue {
   0%, 100% { box-shadow: 0 0 0 3px var(--accent-ring); }
@@ -790,7 +790,6 @@ h1.reveal, h2.reveal {
    -------------------------------------------------------------------------- */
 .pricing-grid {
   display: grid;
-  /* Default: 4 columns on large desktop */
   grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem;
   align-items: stretch;
@@ -806,7 +805,7 @@ h1.reveal, h2.reveal {
   padding: 2rem 1.5rem;
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
   position: relative;
 }
 
@@ -848,7 +847,7 @@ h1.reveal, h2.reveal {
   flex-direction: column;
   align-items: flex-start;
   margin-bottom: 1.5rem;
-  min-height: 95px; /* Aligns features across cards */
+  min-height: 95px;
 }
 
 .price-original {
@@ -929,14 +928,14 @@ h1.reveal, h2.reveal {
   padding: 0.85rem 1.25rem;
   font-weight: 600;
   font-size: 0.9rem;
-  transition: all 0.25s var(--ease);
+  transition: all 0.25s ease;
 }
 .btn-outline-dark:hover {
   background: var(--bg);
   border-color: var(--ink);
 }
 .btn-outline-dark i {
-  transition: transform 0.2s var(--ease);
+  transition: transform 0.2s ease;
 }
 .btn-outline-dark:hover i {
   transform: translateX(3px);
@@ -975,20 +974,45 @@ h1.reveal, h2.reveal {
   color: var(--text-on-dark);
 }
 
-/* FIX: Ensure the button inside the dark card is highly visible */
-.pricing-card--popular .pricing-cta .btn {
-  background: var(--accent);
-  color: #ffffff;
-  border: 1px solid var(--accent);
-  box-shadow: 0 4px 15px rgba(47, 107, 255, 0.3);
+/* ==========================================================================
+   THE FIX: Force the button inside the dark "Business" card to be visible
+   ========================================================================== */
+
+.pricing-card--popular .pricing-cta .btn-outline-dark {
+  background-color: var(--accent) !important; /* Solid Blue */
+  color: #ffffff !important;                  /* White text */
+  border: 1px solid var(--accent) !important;
+  box-shadow: 0 4px 15px rgba(47, 107, 255, 0.3) !important;
+  opacity: 1 !important;
 }
 
-.pricing-card--popular .pricing-cta .btn:hover {
-  background: var(--accent-hover);
-  border-color: var(--accent-hover);
-  color: #ffffff;
+.pricing-card--popular .pricing-cta .btn-outline-dark:hover {
+  background-color: var(--accent-hover) !important;
+  border-color: var(--accent-hover) !important;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(47, 107, 255, 0.4);
+  box-shadow: 0 8px 20px rgba(47, 107, 255, 0.4) !important;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+  .pricing-card--popular:hover {
+    transform: none;
+  }
+  .pricing-price-wrap {
+    min-height: auto;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -2033,8 +2057,8 @@ h1.reveal, h2.reveal {
   position: fixed;
   width: 60px;
   height: 60px;
-  bottom: 100px; /* <--- INCREASE THIS VALUE to push it up above the Netlify badge */
-  right: 20px;
+  bottom: 100px; 
+  right: 10px; /* <--- DECREASED from 20px to shift it further right */
   background-color: #25d366;
   color: #FFF;
   border-radius: 50px;
@@ -2045,6 +2069,13 @@ h1.reveal, h2.reveal {
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.3s ease; /* Optional: adds a smooth animation if hovered */
+}
+
+/* Optional: Adds a nice little pop effect when hovering over it */
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.4);
 }
 
 /* On mobile the demo banner + hint text need slightly tighter type */
