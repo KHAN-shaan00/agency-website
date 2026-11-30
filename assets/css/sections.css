@@ -213,6 +213,17 @@ body.menu-open { overflow: hidden; }
 .site-header.menu-open .brand__name { color: #fff; }
 .site-header.menu-open { background: var(--ink); box-shadow: none; }
 
+
+/* =========================================================
+   COMPANY LOGO STYLES
+   ========================================================= */
+
+.brand__logo {
+  width: auto;
+  height: 32px; /* Adjust this value if you want the logo bigger or smaller */
+  object-fit: contain; /* Prevents the logo from stretching */
+  border-radius: 4px; /* Optional: rounds the corners slightly */
+}
 /* =========================================================
    2. HERO
    ========================================================= */
