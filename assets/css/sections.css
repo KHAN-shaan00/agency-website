@@ -125,6 +125,8 @@
   }
 }
 
+
+
 .nav__toggle {
   display: inline-flex;
   flex-direction: column;
@@ -214,6 +216,9 @@ body.menu-open { overflow: hidden; }
 .site-header.menu-open { background: var(--ink); box-shadow: none; }
 
 
+
+
+
 /* =========================================================
    COMPANY LOGO STYLES
    ========================================================= */
@@ -225,8 +230,33 @@ body.menu-open { overflow: hidden; }
   border-radius: 4px; /* Optional: rounds the corners slightly */
 }
 /* =========================================================
+   NAVBAR FIX: Jab menu open ho toh white background hat jaye
+   ========================================================= */
+
+/* Jab menu open ho, toh navbar ka background forcefully dark karein */
+.site-header.is-scrolled.menu-open {
+  background: var(--ink) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+/* Logo aur links ko white force karein */
+.site-header.is-scrolled.menu-open .brand__name {
+  color: #fff !important;
+}
+
+/* Hamburger icon (X) ko white force karein */
+.site-header.is-scrolled.menu-open .nav__toggle-bar {
+  background: #fff !important;
+}
+
+/* =========================================================
    2. HERO
    ========================================================= */
+
+
+
 
 .hero {
   position: relative;

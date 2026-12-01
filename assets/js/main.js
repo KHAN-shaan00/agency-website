@@ -23,6 +23,9 @@
       menu.classList.toggle("is-open", !isOpen);
       menu.setAttribute("aria-hidden", isOpen);
       document.body.classList.toggle("menu-open", !isOpen);
+      
+      // YEH LINE ZAROORI HAI: Taaki pata chale ki menu open hai
+      header.classList.toggle("menu-open", !isOpen); 
     });
 
     // Close menu when clicking a link
@@ -32,6 +35,9 @@
         menu.classList.remove("is-open");
         menu.setAttribute("aria-hidden", "true");
         document.body.classList.remove("menu-open");
+        
+        // Close karne par header se menu-open class hatayein
+        header.classList.remove("menu-open");
       });
     });
   }

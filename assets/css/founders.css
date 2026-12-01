@@ -1,0 +1,155 @@
+/* =========================================================
+   FOUNDERS PAGE SPECIFIC STYLES (Dark Hero Theme)
+   ========================================================= */
+
+/* Hero Section Background */
+.founders-hero {
+  position: relative;
+  padding-top: calc(var(--nav-h) + 1rem);
+  padding-bottom: 6rem;
+  background: var(--ink); /* Dark background */
+  color: var(--text-on-dark);
+  overflow: hidden;
+}
+
+/* Override section title colors for dark background */
+.founders-hero .hero__title { color: #fff;}
+.founders-hero .hero__subtitle { color: var(--text-on-dark-muted); }
+
+/* =========================================================
+   FOUNDERS HERO HEADING (H5 OVERRIDE)
+   ========================================================= */
+
+
+.founders-hero h5.hero__title {
+  /* Yahan humne size chhota kar diya hai (max size 3.5rem kar diya hai) */
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem); 
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0;
+  padding: 0;
+}
+
+/* Accent color text ke liye */
+.founders-hero .hero__title-accent {
+  background: linear-gradient(92deg, #93BBFF 0%, #C9D8FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtitle spacing adjust karna */
+.founders-hero .hero__subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-on-dark-muted);
+  max-width: 52ch;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Grid Layout */
+.founders-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .founders-grid { 
+    grid-template-columns: 1fr 1fr; 
+  }
+}
+
+/* Founder Card (Kept white for contrast against dark bg) */
+.founder-card {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); /* Deeper shadow for dark mode */
+  transition: transform var(--dur-2) var(--ease-out), 
+              box-shadow var(--dur-2) var(--ease-out);
+}
+
+.founder-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Card Image */
+.founder-card__img {
+  width: 100%;
+  height: 320px;
+  background: var(--surface-dark);
+  object-fit: cover;
+  object-position: top center;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Card Content */
+.founder-card__content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.founder-card__name {
+  font-size: 1.75rem;
+  color: var(--text-heading);
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+.founder-card__role {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.founder-card__bio {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+/* Tags */
+.founder-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.founder-tag {
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+/* CTA Section at the bottom (Light background) */
+.founders-cta {
+  padding-block: 6rem;
+  text-align: center;
+  background: var(--bg);
+}
+
+.founders-cta .section-lead {
+  margin: 1rem auto 2rem;
+}
