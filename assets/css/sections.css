@@ -1901,7 +1901,8 @@ h1.reveal, h2.reveal {
   position: fixed !important;
   right: 20px !important;
   left: auto !important;
-  bottom: calc(60px + env(safe-area-inset-bottom, 0px)) !important;
+  bottom: calc(40px + env(safe-area-inset-bottom, 0px)) !important;
+ 
   z-index: 99999 !important;
 
   display: inline-flex;
@@ -1931,7 +1932,7 @@ h1.reveal, h2.reveal {
 @media (max-width: 480px) {
   .wa-fab {
     right: 15px !important;
-    bottom: calc(65px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: calc(40px + env(safe-area-inset-bottom, 0px)) !important;
     width: 50px;
     height: 50px;
   }
@@ -1941,7 +1942,7 @@ h1.reveal, h2.reveal {
 @media (min-width: 481px) and (max-width: 767px) {
   .wa-fab {
     right: 20px !important;
-    bottom: 65px !important;
+    bottom: 40px !important;
     width: 52px;
     height: 52px;
   }
