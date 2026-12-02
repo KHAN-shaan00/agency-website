@@ -1494,19 +1494,32 @@ h1.reveal, h2.reveal {
 }
 
 /* =========================================================
-   10. TESTIMONIALS
+   10. TESTIMONIALS (Custom Design)
    ========================================================= */
 
 .testimonials {
+  position: relative;
   padding-block: var(--section-y);
   background: var(--bg);
   border-top: 1px solid var(--border);
 }
+
 .testimonials__grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
+  margin-top: 3rem;
 }
+
+/* Desktop par 3 columns, Tablet par 2 */
+@media (min-width: 768px) {
+  .testimonials__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .testimonials__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Individual Card Design */
 .testi-card {
   display: flex;
   flex-direction: column;
@@ -1518,25 +1531,34 @@ h1.reveal, h2.reveal {
   position: relative;
   overflow: hidden;
   transition: border-color var(--dur-2) var(--ease-out),
-              box-shadow var(--dur-3) var(--ease-out);
+              box-shadow var(--dur-3) var(--ease-out),
+              transform var(--dur-2) var(--ease-out);
 }
+
 .testi-card:hover {
   border-color: var(--border-strong);
   box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
 }
+
+/* 5 Stars */
 .testi-card__stars {
   display: flex;
   gap: 3px;
-  font-size: 0.875rem;
+  font-size: 1.125rem;
   letter-spacing: 2px;
-  color: #F59E0B;
+  color: #F59E0B; /* Golden Yellow */
 }
+
+/* Quote Text */
 .testi-card__quote {
   font-size: 0.9375rem;
   color: var(--text-heading);
   line-height: 1.65;
   letter-spacing: -0.005em;
 }
+
+/* Author Section */
 .testi-card__author {
   display: flex;
   align-items: center;
@@ -1545,26 +1567,32 @@ h1.reveal, h2.reveal {
   padding-top: 1.25rem;
   border-top: 1px solid var(--border);
 }
+
+/* Avatar Circle */
 .testi-card__avatar {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 700;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.02em;
 }
+
+/* Author Name & Role */
 .testi-card__author strong {
   display: block;
   font-size: 0.875rem;
   color: var(--text-heading);
   font-weight: 600;
   letter-spacing: -0.005em;
+  margin-bottom: 2px;
 }
+
 .testi-card__role {
   font-size: 0.75rem;
   color: var(--text-muted);
