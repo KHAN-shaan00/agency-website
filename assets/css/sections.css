@@ -1494,108 +1494,33 @@ h1.reveal, h2.reveal {
 }
 
 /* =========================================================
-   10. TESTIMONIALS (Custom Design)
+   10. TESTIMONIALS (Pinpraise Widget Layout)
    ========================================================= */
 
 .testimonials {
   position: relative;
-  padding-block: var(--section-y);
+  padding-block: calc(var(--section-y) + 0.5rem); 
   background: var(--bg);
   border-top: 1px solid var(--border);
 }
 
-.testimonials__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-  margin-top: 3rem;
-}
-
-/* Desktop par 3 columns, Tablet par 2 */
-@media (min-width: 768px) {
-  .testimonials__grid { grid-template-columns: repeat(2, 1fr); }
-}
-@media (min-width: 1024px) {
-  .testimonials__grid { grid-template-columns: repeat(3, 1fr); }
-}
-
-/* Individual Card Design */
-.testi-card {
+.testimonials__widget-wrapper {
+  margin-top: 2rem; /* Space between the header text and the reviews */
   display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  padding: 2rem 1.75rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  position: relative;
-  overflow: hidden;
-  transition: border-color var(--dur-2) var(--ease-out),
-              box-shadow var(--dur-3) var(--ease-out),
-              transform var(--dur-2) var(--ease-out);
-}
-
-.testi-card:hover {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-3px);
-}
-
-/* 5 Stars */
-.testi-card__stars {
-  display: flex;
-  gap: 3px;
-  font-size: 1.125rem;
-  letter-spacing: 2px;
-  color: #F59E0B; /* Golden Yellow */
-}
-
-/* Quote Text */
-.testi-card__quote {
-  font-size: 0.9375rem;
-  color: var(--text-heading);
-  line-height: 1.65;
-  letter-spacing: -0.005em;
-}
-
-/* Author Section */
-.testi-card__author {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: auto;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-}
-
-/* Avatar Circle */
-.testi-card__avatar {
-  display: inline-flex;
-  align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-weight: 700;
-  font-size: 0.8125rem;
-  letter-spacing: 0.02em;
+  align-items: flex-start; /* Changed from center to flex-start to prevent vertical stretching */
+  width: 100%;
 }
 
-/* Author Name & Role */
-.testi-card__author strong {
-  display: block;
-  font-size: 0.875rem;
-  color: var(--text-heading);
-  font-weight: 600;
-  letter-spacing: -0.005em;
-  margin-bottom: 2px;
+
+.testimonials__widget-wrapper > div[data-pinpraise-widget] {
+  width: 100%;
+  
 }
 
-.testi-card__role {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+
+.testimonials__grid {
+  display: none; 
 }
 
 /* =========================================================
