@@ -25,19 +25,19 @@
 
   /* ---------- Validation Rules ---------- */
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  const PHONE_RE = /^\+?[\d][\d\s().-]{6,19}$/;
+  // NAYA: Sirf exact 10 digit number allow karega
+  const PHONE_RE = /^[0-9]{10}$/; 
 
   const rules = {
     name: { test: (v) => v.trim().length >= 2, msg: "Please enter your full name." },
     email: { test: (v) => EMAIL_RE.test(v.trim()), msg: "Please enter a valid email address." },
     phone: { 
       test: (v) => {
-        const v2 = v.trim();
-        if (!PHONE_RE.test(v2)) return false;
-        const digits = v2.replace(/\D/g, "");
-        return digits.length >= 7 && digits.length <= 15;
+        // Spaces ya hyphen hata kar sirf digits check karega
+        const cleanNumber = v.trim().replace(/\D/g, '');
+        return PHONE_RE.test(cleanNumber);
       },
-      msg: "Please enter a valid phone number."
+      msg: "Please enter a valid 10-digit mobile number."
     },
     service: { test: (v) => v.trim() !== "", msg: "Please choose a service." },
     message: { test: (v) => v.trim().length >= 20, msg: "Please describe your project in at least 20 characters." },
@@ -81,6 +81,10 @@
     if (!field) return;
     field.addEventListener("blur", () => validateField(name));
     field.addEventListener("input", () => {
+      // Sirf numbers type karne de phone field mein
+      if (name === 'phone') {
+        field.value = field.value.replace(/[^0-9]/g, '').slice(0, 10);
+      }
       if (field.getAttribute("aria-invalid") === "true") validateField(name);
     });
   });
@@ -115,7 +119,6 @@
     if (success) success.hidden = true;
     
     if (panel) {
-      // Restore default error text if not a fallback
       if (!isFallback) {
         panel.innerHTML = `<strong>Network error.</strong><p>We couldn't send your email. Please try again.</p>`;
       }
@@ -177,7 +180,6 @@
     const data = collectData();
     setBusy(true);
 
-    // Fallback if endpoint is missing
     if (!FORMSPREE_ENDPOINT || FORMSPREE_ENDPOINT.includes("your-form-id")) {
       const text = encodeURIComponent(buildWhatsAppText(data));
       window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, "_blank", "noopener");
@@ -202,12 +204,10 @@
       form.reset();
       showSuccess();
       
-      // Clear saved CTA data
       sessionStorage.removeItem("nf_selected_service");
       sessionStorage.removeItem("nf_selected_package");
 
     } catch (err) {
-      // Show error and open WhatsApp as backup
       showFailure();
       const text = encodeURIComponent(buildWhatsAppText(data));
       window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, "_blank", "noopener");
