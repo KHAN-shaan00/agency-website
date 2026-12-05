@@ -1349,6 +1349,7 @@ h1.reveal, h2.reveal {
   max-width: 640px;
 }
 .portfolio__demo-note strong { color: var(--text-heading); font-weight: 600; }
+.portfolio__demo-note em { font-style: normal; font-weight: 600; color: var(--text-heading); }
 
 /* Filter bar */
 .portfolio__filters {
@@ -1468,6 +1469,124 @@ h1.reveal, h2.reveal {
   font-weight: 600;
   color: var(--text-muted);
   cursor: default;
+}
+
+/* =========================================================
+   LIVE PROJECT — screenshot media, badge, tags, live link
+   ========================================================= */
+
+/* Screenshot-based thumbnail replaces the mock-browser look */
+.project-thumb--screenshot {
+  padding: 0;
+  background: #0f0f0f;
+  overflow: hidden;
+}
+.project-thumb__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s var(--ease-out);
+}
+
+/* Whole media area is a link */
+.project-card__live-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+.project-card__live-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.project-card__live-link:hover .project-thumb__img,
+.project-card__live-link:focus-visible .project-thumb__img {
+  transform: scale(1.04);
+}
+
+/* Live overlay is accent-coloured and always visible on touch devices */
+.project-card__overlay--live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--accent);
+  color: #fff;
+}
+@media (hover: none) {
+  .project-card__overlay--live { transform: translateY(0); }
+}
+
+/* "Live" badge pinned to the media corner */
+.project-card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #16a34a;
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(10, 15, 28, 0.25);
+  pointer-events: none;
+}
+
+/* Highlight tags under the description */
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.project-card__tags li {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Live call-to-action link */
+.project-card__link--live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-heading);
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  text-decoration: none;
+  transition: color var(--dur-2) var(--ease-out),
+              background var(--dur-2) var(--ease-out),
+              border-color var(--dur-2) var(--ease-out);
+}
+.project-card__link--live:hover,
+.project-card__link--live:focus-visible {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.project-card__link--live svg {
+  transition: transform var(--dur-2) var(--ease-out);
+}
+.project-card__link--live:hover svg,
+.project-card__link--live:focus-visible svg {
+  transform: translateX(3px);
 }
 
 /* Thumbnails (kept from previous implementation, minor refinements) */

@@ -136,7 +136,7 @@
                    <!-- Trust indicators -->
           <ul class="hero__trust reveal" data-delay="4" role="list">
             <li class="hero__trust-item">
-              <strong>50+</strong>
+              <strong>5+</strong>
               <span>Projects delivered</span>
             </li>
             <li class="hero__trust-item">
@@ -542,242 +542,296 @@
   </div>
 </section>
 
-       <!-- ===================== PORTFOLIO ===================== -->
-    <section class="portfolio" id="portfolio">
-      <div class="container">
+   <!-- ===================== PORTFOLIO ===================== -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
 
-        <header class="section-head section-head--center reveal">
-          <p class="section-eyebrow">Our work</p>
-          <h2 class="section-title">Projects we've designed &amp; built</h2>
-          <p class="section-lead">
-            A selection of builds across business sites, e-commerce, web apps and mobile.
-            <span class="portfolio__demo-note">
-              <strong>Note:</strong> the samples below are demonstration projects used to illustrate
-              our work style — they are not real client engagements. Real case studies will be
-              added as projects go live.
+    <header class="section-head section-head--center reveal">
+      <p class="section-eyebrow">Our work</p>
+      <h2 class="section-title">Projects we've designed &amp; built</h2>
+      <p class="section-lead">
+        A selection of builds across business sites, e-commerce, web apps and mobile.
+        <span class="portfolio__demo-note">
+          <strong>Note:</strong> samples marked <em>Demo</em> are demonstration projects used to
+          illustrate our work style — they are not real client engagements. Projects marked
+          <em>Live</em> are real, deployed builds.
+        </span>
+      </p>
+    </header>
+
+    <!-- Filter bar -->
+    <div class="portfolio__filters reveal" role="tablist" aria-label="Portfolio categories">
+      <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">Business</button>
+      <button class="filter-btn" data-filter="wordpress" role="tab" aria-selected="false">WordPress</button>
+      <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-commerce</button>
+      <button class="filter-btn" data-filter="webapp" role="tab" aria-selected="false">Web Apps</button>
+      <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile Apps</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="portfolio__grid" id="portfolio-grid">
+
+      <!-- 1. LIVE PROJECT · Al-Rizq Restaurant -->
+      <article class="project-card reveal" data-category="business" data-live="true">
+        <div class="project-card__media">
+          <a class="project-card__live-link"
+             href="https://al-rizq.netlify.app/"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Visit the live Al-Rizq Restaurant website (opens in a new tab)">
+            <div class="project-thumb project-thumb--screenshot">
+              <img
+                class="project-thumb__img"
+                src="./Photos/p1ss1.jpeg"
+                alt="Screenshot of the Al-Rizq Restaurant homepage showing the charcoal-grilled kebab hero section and WhatsApp ordering call to action"
+                width="1280" height="800"
+                loading="lazy" decoding="async">
+            </div>
+            <span class="project-card__overlay project-card__overlay--live">
+              View live site
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
             </span>
+          </a>
+          <span class="project-card__badge">Live</span>
+        </div>
+
+        <div class="project-card__body">
+          <span class="project-card__cat">Business Website</span>
+          <h3 class="project-card__title">Al-Rizq Restaurant</h3>
+          <p class="project-card__desc">
+            Single-page restaurant site for a Mughlai &amp; North Indian kitchen in Kalkaji, New Delhi —
+            charcoal-grill menu showcase, Google review highlights, and a build-your-order cart that
+            sends the order straight to the kitchen on WhatsApp.
           </p>
-        </header>
-
-        <!-- Filter bar -->
-        <div class="portfolio__filters reveal" role="tablist" aria-label="Portfolio categories">
-          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">Business</button>
-          <button class="filter-btn" data-filter="wordpress" role="tab" aria-selected="false">WordPress</button>
-          <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-commerce</button>
-          <button class="filter-btn" data-filter="webapp" role="tab" aria-selected="false">Web Apps</button>
-          <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile Apps</button>
-        </div>
-
-        <!-- Grid -->
-        <div class="portfolio__grid" id="portfolio-grid">
-
-          <!-- 1. Business -->
-          <article class="project-card reveal" data-category="business">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--business" role="img" aria-label="Preview of a business website mockup" aria-hidden="true">
-                <div class="thumb-bar">
-                  <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-                  <span class="thumb-url">demo-site.build</span>
-                </div>
-                <div class="thumb-body">
-                  <div class="thumb-hero"></div>
-                  <div class="thumb-line"></div>
-                  <div class="thumb-line short"></div>
-                  <div class="thumb-btn"></div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">Business Website</span>
-              <h3 class="project-card__title">Demo · Clinic &amp; Booking Site</h3>
-              <p class="project-card__desc">
-                Sample multi-page clinic site with appointment form, doctor profiles and
-                WhatsApp-first enquiry flow.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-          <!-- 2. WordPress -->
-          <article class="project-card reveal" data-delay="1" data-category="wordpress">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--wordpress" aria-hidden="true">
-                <div class="thumb-bar">
-                  <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-                  <span class="thumb-url">demo-blog.build</span>
-                </div>
-                <div class="thumb-body">
-                  <div class="thumb-grid">
-                    <div class="thumb-tile"></div>
-                    <div class="thumb-tile"></div>
-                    <div class="thumb-tile"></div>
-                    <div class="thumb-tile"></div>
-                  </div>
-                  <div class="thumb-line"></div>
-                  <div class="thumb-line short"></div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">WordPress</span>
-              <h3 class="project-card__title">Demo · Editorial Blog</h3>
-              <p class="project-card__desc">
-                Custom WordPress theme with category browsing, author pages and
-                clean reading typography.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-          <!-- 3. E-commerce -->
-          <article class="project-card reveal" data-delay="2" data-category="ecommerce">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--ecommerce" aria-hidden="true">
-                <div class="thumb-bar">
-                  <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-                  <span class="thumb-url">demo-store.build</span>
-                </div>
-                <div class="thumb-body">
-                  <div class="thumb-products">
-                    <div class="thumb-product"></div>
-                    <div class="thumb-product"></div>
-                    <div class="thumb-product"></div>
-                  </div>
-                  <div class="thumb-line"></div>
-                  <div class="thumb-btn"></div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">E-commerce</span>
-              <h3 class="project-card__title">Demo · Fashion Store</h3>
-              <p class="project-card__desc">
-                WooCommerce concept store with category filters, quick add-to-cart and a
-                mobile-first checkout.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-          <!-- 4. Web App -->
-          <article class="project-card reveal" data-delay="3" data-category="webapp">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--webapp" aria-hidden="true">
-                <div class="thumb-bar">
-                  <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-                  <span class="thumb-url">demo-dashboard.build</span>
-                </div>
-                <div class="thumb-body thumb-body--dash">
-                  <div class="thumb-dash-side"></div>
-                  <div class="thumb-dash-main">
-                    <div class="thumb-dash-card"></div>
-                    <div class="thumb-dash-card"></div>
-                    <div class="thumb-dash-chart"></div>
-                  </div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">Web Application</span>
-              <h3 class="project-card__title">Demo · Admin Dashboard</h3>
-              <p class="project-card__desc">
-                Sample authenticated dashboard concept with data tables, filters and
-                role-based access.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-          <!-- 5. Mobile -->
-          <article class="project-card reveal" data-category="mobile">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--mobile" aria-hidden="true">
-                <div class="thumb-phone">
-                  <div class="thumb-notch"></div>
-                  <div class="thumb-phone-body">
-                    <div class="thumb-phone-line"></div>
-                    <div class="thumb-phone-line short"></div>
-                    <div class="thumb-phone-card"></div>
-                    <div class="thumb-phone-btn"></div>
-                  </div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">Mobile App</span>
-              <h3 class="project-card__title">Demo · Booking App UI</h3>
-              <p class="project-card__desc">
-                Mobile booking flow concept with login, calendar, confirmation and
-                push-notification states.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-          <!-- 6. Business -->
-          <article class="project-card reveal" data-delay="1" data-category="business">
-            <div class="project-card__media">
-              <div class="project-thumb project-thumb--business-alt" aria-hidden="true">
-                <div class="thumb-bar">
-                  <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-                  <span class="thumb-url">demo-agency.build</span>
-                </div>
-                <div class="thumb-body">
-                  <div class="thumb-hero-alt"></div>
-                  <div class="thumb-line"></div>
-                  <div class="thumb-line short"></div>
-                  <div class="thumb-row">
-                    <div class="thumb-tile"></div>
-                    <div class="thumb-tile"></div>
-                  </div>
-                </div>
-              </div>
-              <span class="project-card__overlay">Demo preview</span>
-            </div>
-            <div class="project-card__body">
-              <span class="project-card__cat">Business Website</span>
-              <h3 class="project-card__title">Demo · Consultant Landing</h3>
-              <p class="project-card__desc">
-                One-page consultant site with services, testimonials and a multi-step
-                contact form concept.
-              </p>
-              <span class="project-card__link" aria-disabled="true">
-                Demo — no live link
-              </span>
-            </div>
-          </article>
-
-        </div>
-
-        <!-- Bottom CTA -->
-        <div class="portfolio__cta reveal">
-          <p>Want to be our next case study?</p>
-          <a href="#contact" class="btn btn--primary btn--lg">
-            Start Your Project
-            <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <ul class="project-card__tags" aria-label="Project highlights">
+            <li>Basic Plan</li>
+            <li>Mobile-first</li>
+            <li>WhatsApp ordering</li>
+            <li>Delivery included</li>
+          </ul>
+          <a class="project-card__link project-card__link--live"
+             href="https://al-rizq.netlify.app/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit live site
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
         </div>
+      </article>
 
-      </div>
-    </section>
+      <!-- 2. Business (Demo) -->
+      <article class="project-card reveal" data-delay="1" data-category="business">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--business" aria-hidden="true">
+            <div class="thumb-bar">
+              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
+              <span class="thumb-url">demo-site.build</span>
+            </div>
+            <div class="thumb-body">
+              <div class="thumb-hero"></div>
+              <div class="thumb-line"></div>
+              <div class="thumb-line short"></div>
+              <div class="thumb-btn"></div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Business Website</span>
+          <h3 class="project-card__title">Demo · Clinic &amp; Booking Site</h3>
+          <p class="project-card__desc">
+            Sample multi-page clinic site with appointment form, doctor profiles and
+            WhatsApp-first enquiry flow.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+      <!-- 3. WordPress (Demo) -->
+      <article class="project-card reveal" data-delay="2" data-category="wordpress">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--wordpress" aria-hidden="true">
+            <div class="thumb-bar">
+              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
+              <span class="thumb-url">demo-blog.build</span>
+            </div>
+            <div class="thumb-body">
+              <div class="thumb-grid">
+                <div class="thumb-tile"></div>
+                <div class="thumb-tile"></div>
+                <div class="thumb-tile"></div>
+                <div class="thumb-tile"></div>
+              </div>
+              <div class="thumb-line"></div>
+              <div class="thumb-line short"></div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">WordPress</span>
+          <h3 class="project-card__title">Demo · Editorial Blog</h3>
+          <p class="project-card__desc">
+            Custom WordPress theme with category browsing, author pages and
+            clean reading typography.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+      <!-- 4. E-commerce (Demo) -->
+      <article class="project-card reveal" data-delay="3" data-category="ecommerce">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--ecommerce" aria-hidden="true">
+            <div class="thumb-bar">
+              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
+              <span class="thumb-url">demo-store.build</span>
+            </div>
+            <div class="thumb-body">
+              <div class="thumb-products">
+                <div class="thumb-product"></div>
+                <div class="thumb-product"></div>
+                <div class="thumb-product"></div>
+              </div>
+              <div class="thumb-line"></div>
+              <div class="thumb-btn"></div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">E-commerce</span>
+          <h3 class="project-card__title">Demo · Fashion Store</h3>
+          <p class="project-card__desc">
+            WooCommerce concept store with category filters, quick add-to-cart and a
+            mobile-first checkout.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+      <!-- 5. Web App (Demo) -->
+      <article class="project-card reveal" data-delay="4" data-category="webapp">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--webapp" aria-hidden="true">
+            <div class="thumb-bar">
+              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
+              <span class="thumb-url">demo-dashboard.build</span>
+            </div>
+            <div class="thumb-body thumb-body--dash">
+              <div class="thumb-dash-side"></div>
+              <div class="thumb-dash-main">
+                <div class="thumb-dash-card"></div>
+                <div class="thumb-dash-card"></div>
+                <div class="thumb-dash-chart"></div>
+              </div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Web Application</span>
+          <h3 class="project-card__title">Demo · Admin Dashboard</h3>
+          <p class="project-card__desc">
+            Sample authenticated dashboard concept with data tables, filters and
+            role-based access.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+      <!-- 6. Mobile (Demo) -->
+      <article class="project-card reveal" data-delay="5" data-category="mobile">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--mobile" aria-hidden="true">
+            <div class="thumb-phone">
+              <div class="thumb-notch"></div>
+              <div class="thumb-phone-body">
+                <div class="thumb-phone-line"></div>
+                <div class="thumb-phone-line short"></div>
+                <div class="thumb-phone-card"></div>
+                <div class="thumb-phone-btn"></div>
+              </div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Mobile App</span>
+          <h3 class="project-card__title">Demo · Booking App UI</h3>
+          <p class="project-card__desc">
+            Mobile booking flow concept with login, calendar, confirmation and
+            push-notification states.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+      <!-- 7. Business (Demo) -->
+      <article class="project-card reveal" data-delay="6" data-category="business">
+        <div class="project-card__media">
+          <div class="project-thumb project-thumb--business-alt" aria-hidden="true">
+            <div class="thumb-bar">
+              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
+              <span class="thumb-url">demo-agency.build</span>
+            </div>
+            <div class="thumb-body">
+              <div class="thumb-hero-alt"></div>
+              <div class="thumb-line"></div>
+              <div class="thumb-line short"></div>
+              <div class="thumb-row">
+                <div class="thumb-tile"></div>
+                <div class="thumb-tile"></div>
+              </div>
+            </div>
+          </div>
+          <span class="project-card__overlay">Demo preview</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Business Website</span>
+          <h3 class="project-card__title">Demo · Consultant Landing</h3>
+          <p class="project-card__desc">
+            One-page consultant site with services, testimonials and a multi-step
+            contact form concept.
+          </p>
+          <span class="project-card__link" aria-disabled="true">
+            Demo — no live link
+          </span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="portfolio__cta reveal">
+      <p>Want to be our next case study?</p>
+      <a href="#contact" class="btn btn--primary btn--lg">
+        Start Your Project
+        <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
         <!-- ===================== WHY CHOOSE US (id="about") ===================== -->
    <section class="why" id="about">
   <div class="container why__inner">
