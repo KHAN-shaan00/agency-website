@@ -1421,8 +1421,19 @@
 	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
 	createChat({
-		webhookUrl: 'https://salauddeen.app.n8n.cloud/webhook/50259a37-5559-4e11-87fc-8eaf1b6bf8b2/chat'
-	});
+  webhookUrl: 'https://salauddeen.app.n8n.cloud/webhook/50259a37-5559-4e11-87fc-8eaf1b6bf8b2/chat',
+  initialMessages: [
+    'Hi there! 👋',
+    'My name is GulikaGlobal. How can I assist you today?'
+  ],
+  i18n: {
+    en: {
+      title: 'Hi there! 👋',
+      subtitle: "Start a chat. We're here to help you 24/7.",
+      // ...
+    }
+  }
+});
   
 </script>
 
