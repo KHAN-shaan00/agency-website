@@ -2617,6 +2617,274 @@ h1.reveal, h2.reveal {
   color: var(--text-heading);
 }
 
+/* =========================================================
+   WEDDING INVITATION PROMO SECTION (ROYAL ORANGE & GOLD THEME)
+   ========================================================= */
+
+.wedding-promo {
+  padding-block: var(--space-6);
+  background: #FFFBEB; /* Very soft warm yellow background */
+}
+
+.wedding-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  background: #FFFFFF;
+  border: 2px solid #FDE68A; /* Golden border */
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 20px 40px -15px rgba(217, 119, 6, 0.15); /* Orange glow */
+  position: relative;
+}
+
+@media (min-width: 900px) {
+  .wedding-card { grid-template-columns: 1.4fr 1fr; }
+}
+
+.wedding-content {
+  padding: 3rem;
+  z-index: 2;
+}
+
+/* Glowing Badge */
+.wedding-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  background: #FEF3C7;
+  color: #B45309;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid #FDE68A;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background: #D97706;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.7);
+  animation: pulse-orange 2s infinite;
+}
+
+@keyframes pulse-orange {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(217, 119, 6, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(217, 119, 6, 0); }
+}
+
+.wedding-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: #78350F; /* Deep brown/orange */
+  margin-bottom: 0.75rem;
+  line-height: 1.1;
+}
+
+.wedding-subtitle {
+  color: #92400E; /* Saffron brown */
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Pricing */
+.wedding-pricing {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed #FDE68A;
+}
+
+.price-old {
+  font-size: 1.25rem;
+  color: #9CA3AF;
+  text-decoration: line-through;
+}
+
+.price-new {
+  font-size: 3.5rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: #D97706; /* Bright Orange */
+  line-height: 1;
+}
+
+.price-off {
+  background: #D97706;
+  color: white;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transform: rotate(-5deg);
+}
+
+/* Features */
+.wedding-features ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 600px) {
+  .wedding-features ul { grid-template-columns: 1fr 1fr; }
+}
+
+.wedding-features li {
+  font-size: 0.875rem;
+  color: #78350F;
+  font-weight: 500;
+}
+
+/* Actions */
+.wedding-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.wedding-actions .btn--primary {
+  background: #D97706;
+  border-color: #D97706;
+  box-shadow: 0 4px 14px rgba(217, 119, 6, 0.3);
+}
+.wedding-actions .btn--primary:hover {
+  background: #B45309;
+}
+
+.wedding-actions .btn--ghost {
+  color: #D97706;
+  border-color: #FDE68A;
+  background: #FFFBEB;
+}
+.wedding-actions .btn--ghost:hover {
+  background: #FEF3C7;
+  border-color: #D97706;
+}
+
+/* Notice */
+.wedding-notice {
+  font-size: 0.75rem;
+  color: #92400E;
+  background: rgba(254, 243, 199, 0.5);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #FDE68A;
+  line-height: 1.6;
+}
+
+/* Visual Mockup Side */
+.wedding-visual {
+  display: none;
+  background: #FEF3C7;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+@media (min-width: 900px) {
+  .wedding-visual { display: flex; }
+}
+
+.wedding-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#FDE68A 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.6;
+}
+
+.wedding-mockup {
+  background: #fff;
+  width: 240px;
+  height: 380px;
+  border-radius: 2rem;
+  box-shadow: 0 25px 50px -12px rgba(217, 119, 6, 0.25);
+  border: 8px solid #FFF7ED;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.mockup-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mockup-text {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: #D97706;
+  text-transform: uppercase;
+}
+
+.mockup-names {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  color: #78350F;
+  font-style: italic;
+}
+
+.mockup-heart {
+  color: #F59E0B; /* Golden yellow heart */
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  animation: pulse-heart 2s infinite;
+}
+/* =========================================================
+   MOBILE MENU - WEDDING INVITATION HIGHLIGHT (Compact Size)
+   ========================================================= */
+
+.mobile-menu__link--highlight {
+  font-size: 1rem !important; /* Font size chhota kiya (default 1.6rem se) */
+  color: #F59E0B !important; 
+  background: rgba(245, 158, 11, 0.1); 
+  border-radius: var(--radius-sm);
+  
+  /* Padding adjust ki taaki box patla (compact) lage */
+  padding: 0.75rem 1rem !important; 
+  
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: none !important; 
+  border: 1px solid rgba(245, 158, 11, 0.3); 
+  
+  /* Text ko vertically center karne ke liye */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Hover effect */
+.mobile-menu__link--highlight:hover {
+  background: rgba(245, 158, 11, 0.2);
+  color: #FBBF24 !important; 
+}
+
+/* Arrow ka size bhi thoda chhota karein */
+.mobile-menu__link--highlight::after {
+  color: #F59E0B !important;
+  font-size: 0.875rem !important; 
+}
+
+/*end wedding-card css*/
 
 /* On mobile the demo banner + hint text need slightly tighter type */
 @media (max-width: 480px) {
