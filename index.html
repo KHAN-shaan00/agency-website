@@ -3,26 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gulika Global | Transparent Website Development & Pricing</title>
-  <meta name="description" content="Premium websites, WordPress, e-commerce, custom web apps and mobile apps for small businesses, startups, clinics, restaurants and shops. Transparent pricing, real support." />
+  <title>Gulika Global | Free Business Growth Audit & Web Development</title>
+  <meta name="description" content="Get a FREE Business Growth Audit. We review your website, Google Business Profile, and local SEO to help you attract more customers online." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link
-    href="https://api.fontshare.com/v2/css?f[]=satoshi@600,700,800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@600,700,800&display=swap" rel="stylesheet" />
 
   <!-- Styles -->
   <link rel="stylesheet" href="assets/css/base.css" />
   <link rel="stylesheet" href="assets/css/sections.css" />
 
-  <!-- Favicon placeholder (replace with real monogram SVG) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B1220'/><path d='M9 11h4v10H9V11zm10 0h4v10h-4V11zM15 15h2v2h-2z' fill='%233B82F6'/></svg>" />
 </head>
 <body>
@@ -30,67 +23,53 @@
   <!-- ===================== NAVIGATION ===================== -->
   <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Gulika Global Enterprices — home">
+        <img src="./logo.webp" alt="Gulika Global Enterprices Logo" class="brand__logo" />
+        <span class="brand__name">Gulika Global<span class="brand__accent">.</span></span>
+      </a>
 
-      <!-- Brand -->
-   <a href="#hero" class="brand" aria-label="Gulika Global Enterprices — home">
-  <img src="./logo.webp" alt="Gulika Global Enterprices Logo" class="brand__logo" />
-  <span class="brand__name">Gulika Global<span class="brand__accent">.</span></span>
-</a>
-
-            <!-- Desktop links -->
       <ul class="nav__links" role="list">
-        <li><a href="./index.html"   class="nav__link">Home</a></li>
-        <li><a href="#services"   class="nav__link">Services</a></li>
-        <li><a href="#pricing"    class="nav__link">Pricing</a></li>
-        <li><a href="#portfolio"  class="nav__link">Portfolio</a></li>
-        <li><a href="#about"      class="nav__link">About</a></li>
+        <li><a href="./index.html" class="nav__link">Home</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#about" class="nav__link">Why Us</a></li>
         <li><a href="founders.html" class="nav__link">Founders</a></li>
-        <li><a href="#contact"    class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="nav__link">Get Audit</a></li>
       </ul>
 
-      <!-- FIXED Desktop CTA -->
+      <!-- Updated Navbar CTA -->
       <a href="#contact" class="btn btn--primary nav__cta">
-        Get a Quote
+        Get Free Audit
         <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
 
-      <!-- Mobile toggle -->
-      <button
-        class="nav__toggle"
-        type="button"
-        aria-label="Open menu"
-        aria-expanded="false"
-        aria-controls="mobile-menu"
-        id="nav-toggle"
-      >
+      <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" id="nav-toggle">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
       </button>
     </nav>
 
-    <!-- Mobile menu overlay -->
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
       <ul class="mobile-menu__links" role="list">
         <li><a href="./index.html" class="mobile-menu__link" data-close-menu>Home</a></li>
         <li><a href="#services"  class="mobile-menu__link" data-close-menu>Services</a></li>
         <li><a href="#pricing"   class="mobile-menu__link" data-close-menu>Pricing</a></li>
         <li><a href="#portfolio" class="mobile-menu__link" data-close-menu>Portfolio</a></li>
-        <li><a href="#about"     class="mobile-menu__link" data-close-menu>About</a></li>
+        <li><a href="#about"     class="mobile-menu__link" data-close-menu>Why Us</a></li>
         <li><a href="founders.html" class="mobile-menu__link" data-close-menu>Founders</a></li>
-        <li><a href="#contact"   class="mobile-menu__link" data-close-menu>Contact</a></li>
+        <li><a href="#contact"   class="mobile-menu__link" data-close-menu>Get Free Audit</a></li>
       </ul>
       <a href="#contact" class="btn btn--primary mobile-menu__cta" data-close-menu>
-        Get a Quote
+        Get Free Audit
         <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
     </div>
-    
-    
   </header>
 
   <!-- ===================== HERO ===================== -->
@@ -101,322 +80,237 @@
         <div class="hero__glow"></div>
       </div>
 
-      <div class="container hero__inner">
-        <div class="hero__content">
-          <p class="hero__eyebrow reveal">
-            <span class="hero__eyebrow-dot" aria-hidden="true"></span>
-            Premium builds · Transparent pricing
-          </p>
+     <div class="container hero__inner">
+  <div class="hero__content">
+    <p class="hero__eyebrow reveal">
+      <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+      Premium Web Development · Free Audit
+    </p>
 
-          <h1 class="hero__title reveal" data-delay="1">
-            Premium websites &amp; apps —<br />
-            <span class="hero__title-accent">built properly,</span><br />
-            priced honestly.
-          </h1>
+    <!-- Headline connects Audit with Web Development -->
+    <h1 class="hero__title reveal" data-delay="1">
+      Get Your <span class="hero__title-accent">FREE</span><br />
+      Business Growth Audit.
+    </h1>
 
-          <p class="hero__subtitle reveal" data-delay="2">
-            We design and build websites, WordPress, e-commerce stores, custom web
-            applications and mobile apps for shops, clinics, restaurants, startups
-            and growing businesses — with clear pricing and real support.
-          </p>
+    <!-- Subtitle clarifies that you actually BUILD the solutions -->
+    <p class="hero__subtitle reveal" data-delay="2">
+      We don't just tell you what's wrong — we fix it. Gulika Global builds premium websites, e-commerce stores, and custom apps. <strong>Claim your free audit</strong> to get 3 actionable steps, and let our team build the perfect solution for your business.
+    </p>
 
-          <div class="hero__actions reveal" data-delay="3">
-             <a href="#contact" class="btn btn--primary btn--lg">
-              Get a Free Quote
-              <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a href="#services" class="btn btn--ghost btn--lg">
-              Explore Services
-            </a>
-          </div>
+    <div class="hero__actions reveal" data-delay="3">
+       <a href="#contact" class="btn btn--primary btn--lg">
+        Claim Your Free Audit
+        <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <!-- Changed to "View Our Work" to subtly show you are an agency -->
+      <a href="#portfolio" class="btn btn--ghost btn--lg">
+        View Our Work
+      </a>
+    </div>
 
-          <!-- Trust indicators -->
-                   <!-- Trust indicators -->
-          <ul class="hero__trust reveal" data-delay="4" role="list">
-            <li class="hero__trust-item">
-              <strong>5+</strong>
-              <span>Projects delivered</span>
-            </li>
-            <li class="hero__trust-item">
-              <strong>5.0★</strong>
-              <span>Average rating</span>
-            </li>
-            <li class="hero__trust-item">
-              <strong>3-day</strong>
-              <span>Starter turnaround</span>
-            </li>
-          </ul>
+    <!-- Trust Indicators reflecting both Audit and Build -->
+    <ul class="hero__trust reveal" data-delay="4" role="list">
+      <li class="hero__trust-item">
+        <strong>100%</strong>
+        <span>Free Audit</span>
+      </li>
+      <li class="hero__trust-item">
+        <strong>5+</strong>
+        <span>Projects Built</span>
+      </li>
+      <li class="hero__trust-item">
+        <strong>3-5 Days</strong>
+        <span>Dev Turnaround</span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="hero__visual reveal" data-delay="2" aria-hidden="true">
+    <div class="hero__stack" id="hero-stack">
+      <!-- Updated the mock browser to look like a Website/Code Editor -->
+      <div class="stack-card stack-card--browser">
+        <div class="stack-card__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="stack-card__url">gulikaglobal.com</span>
         </div>
-
-        <!-- Premium visual: CSS-rendered device/browser stack -->
-        <div class="hero__visual reveal" data-delay="2" aria-hidden="true">
-          <div class="hero__stack" id="hero-stack">
-            <!-- Browser card -->
-            <div class="stack-card stack-card--browser">
-              <div class="stack-card__bar">
-                <span class="dot dot--red"></span>
-                <span class="dot dot--yellow"></span>
-                <span class="dot dot--green"></span>
-                <span class="stack-card__url">northframe.studio</span>
-              </div>
-              <div class="stack-card__body">
-                <div class="mock-line mock-line--title"></div>
-                <div class="mock-line mock-line--text"></div>
-                <div class="mock-line mock-line--text short"></div>
-                <div class="mock-btn"></div>
-                <div class="mock-grid">
-                  <div class="mock-tile"></div>
-                  <div class="mock-tile"></div>
-                  <div class="mock-tile"></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Floating metric card -->
-            <div class="stack-card stack-card--metric">
-              <div class="metric__label">Conversion</div>
-              <div class="metric__value">+38%</div>
-              <div class="metric__bars">
-                <span style="--h:40%"></span>
-                <span style="--h:65%"></span>
-                <span style="--h:50%"></span>
-                <span style="--h:80%"></span>
-                <span style="--h:95%"></span>
-              </div>
-            </div>
-
-            <!-- Floating badge -->
-            <div class="stack-card stack-card--badge">
-              <span class="badge__dot" aria-hidden="true"></span>
-              Built &amp; launched
-            </div>
+        <div class="stack-card__body">
+          <div class="mock-line mock-line--title"></div>
+          <div class="mock-line mock-line--text"></div>
+          <div class="mock-line mock-line--text short"></div>
+          <div class="mock-btn"></div>
+          <div class="mock-grid">
+            <div class="mock-tile"></div>
+            <div class="mock-tile"></div>
+            <div class="mock-tile"></div>
           </div>
         </div>
       </div>
+
+      <!-- Metric card changed to Conversion instead of Audit -->
+      <div class="stack-card stack-card--metric">
+        <div class="metric__label">Conversion</div>
+        <div class="metric__value">+38%</div>
+        <div class="metric__bars">
+          <span style="--h:40%"></span>
+          <span style="--h:65%"></span>
+          <span style="--h:50%"></span>
+          <span style="--h:80%"></span>
+          <span style="--h:95%"></span>
+        </div>
+      </div>
+
+      <!-- Badge changed to "Built & Launched" -->
+      <div class="stack-card stack-card--badge">
+        <span class="badge__dot" aria-hidden="true"></span>
+        Built &amp; Launched
+      </div>
+    </div>
+  </div>
+</div>
     </section>
 
-    <!-- Anchor stubs so nav links resolve (other sections come later) -->
-        <!-- ===================== SERVICES ===================== -->
+    <!-- ===================== SERVICES (Kept same, updated text slightly) ===================== -->
    <section class="services" id="services">
   <div class="container">
     <header class="section-head section-head--center reveal">
       <p class="section-eyebrow">What we build</p>
-      <h2 class="section-title">Services crafted around your business</h2>
+      <h2 class="section-title">Fix the gaps. Grow your business.</h2>
       <p class="section-lead">
-        Every project is designed and built for you — no templates, no DIY builders.
-        Choose the service that fits today; we'll help you scale when you're ready.
+        Our audit reveals what's holding you back. Then, we design and build the exact solutions to fix it — no templates, no DIY builders.
       </p>
     </header>
 
     <div class="services__grid">
-
       <!-- 1. Static Website -->
       <article class="service-card reveal" data-delay="1">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </div>
         <h3 class="service-card__title">Static Website</h3>
-        <p class="service-card__desc">
-          A fast, focused 5-page site to get your business online quickly — perfect for startups, clinics, and local shops.
-        </p>
+        <p class="service-card__desc">A fast, focused 5-page site to get your business online quickly — perfect for startups and local shops.</p>
         <ul class="service-card__benefits" role="list">
           <li>Up to 5 pages</li>
           <li>Contact form &amp; WhatsApp</li>
           <li>Basic SEO setup</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="Static Website">
-          Get a Quote
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="Static Website">Get a Quote</a>
       </article>
 
       <!-- 2. WordPress Website -->
       <article class="service-card reveal" data-delay="2">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
-            <path d="M4 10l3.5 8L11 8m4 4h4M9 20l3.5-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M4 10l3.5 8L11 8m4 4h4M9 20l3.5-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <h3 class="service-card__title">WordPress Website</h3>
-        <p class="service-card__desc">
-          Fully editable WordPress sites your team can update easily. Choose from Starter or Professional packages.
-        </p>
+        <p class="service-card__desc">Fully editable WordPress sites your team can update easily. Choose from Starter or Professional packages.</p>
         <ul class="service-card__benefits" role="list">
           <li>Up to 10 pages with Premium Theme</li>
           <li>Elementor Pro &amp; Custom coding</li>
           <li>Easy content updates</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="WordPress Development">
-          Get a Quote
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="WordPress Development">Get a Quote</a>
       </article>
 
       <!-- 3. E-commerce Website -->
       <article class="service-card reveal" data-delay="3">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M4 5h2l2.5 11h10L21 8H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.8"/>
-            <circle cx="18" cy="20" r="1.5" stroke="currentColor" stroke-width="1.8"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 5h2l2.5 11h10L21 8H7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="20" r="1.5" stroke="currentColor" stroke-width="1.8"/></svg>
         </div>
         <h3 class="service-card__title">E-commerce Store</h3>
-        <p class="service-card__desc">
-          Sell online with a WooCommerce store built for smooth checkout, product clarity, and repeat purchases.
-        </p>
+        <p class="service-card__desc">Sell online with a WooCommerce store built for smooth checkout, product clarity, and repeat purchases.</p>
         <ul class="service-card__benefits" role="list">
           <li>Unlimited products setup</li>
           <li>Cart, checkout &amp; payment gateway</li>
           <li>Order management &amp; WhatsApp</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="E-commerce Store">
-          Get a Quote
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="E-commerce Store">Get a Quote</a>
       </article>
 
-      <!-- 4. GMB Setup (NEW) -->
+      <!-- 4. GMB Setup -->
       <article class="service-card reveal" data-delay="4">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
         </div>
         <h3 class="service-card__title">Google My Business (GMB)</h3>
-        <p class="service-card__desc">
-          Get found on Google Maps and local searches. We create, verify, and completely set up your GMB profile.
-        </p>
+        <p class="service-card__desc">Get found on Google Maps and local searches. We create, verify, and completely set up your GMB profile.</p>
         <ul class="service-card__benefits" role="list">
           <li>Profile creation &amp; verification</li>
           <li>Business hours &amp; location setup</li>
           <li>Photo &amp; service optimization</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="GMB Setup">
-          Get a Quote
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="GMB Setup">Get a Quote</a>
       </article>
 
-      <!-- 5. Local SEO (NEW) -->
+      <!-- 5. Local SEO (Featured) -->
       <article class="service-card service-card--featured reveal">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M10 8v4m0 0v4m0-4h4m-4 0H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 8v4m0 0v4m0-4h4m-4 0H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <h3 class="service-card__title">Local SEO &amp; GMB Optimization</h3>
-        <p class="service-card__desc">
-          Rank higher on Google Maps. We optimize your website and GMB profile with keywords, reviews, and local citations.
-        </p>
+        <p class="service-card__desc">Rank higher on Google Maps. We optimize your website and GMB profile with keywords, reviews, and local citations.</p>
         <ul class="service-card__benefits" role="list">
           <li>GMB Account optimization</li>
           <li>Local keyword targeting</li>
           <li>Review generation strategy</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="Local SEO">
-          Talk to Us
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="Local SEO">Talk to Us</a>
       </article>
 
-      <!-- 6. Custom Web Application -->
+      <!-- 6. Custom Web App -->
       <article class="service-card reveal">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <h3 class="service-card__title">Custom Web App</h3>
-        <p class="service-card__desc">
-          Bespoke software for booking, CRM, dashboards, or any workflow your business needs — starting from ₹99,999.
-        </p>
+        <p class="service-card__desc">Bespoke software for booking, CRM, dashboards, or any workflow your business needs.</p>
         <ul class="service-card__benefits" role="list">
           <li>Custom backend &amp; database</li>
           <li>Authentication &amp; admin dashboard</li>
           <li>API integrations</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="Custom Web Application">
-          Talk to Us
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="Custom Web Application">Talk to Us</a>
       </article>
 
       <!-- 7. Mobile App Development -->
       <article class="service-card reveal" data-delay="1">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <rect x="7" y="2.5" width="10" height="19" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
-            <path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="7" y="2.5" width="10" height="19" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </div>
         <h3 class="service-card__title">Mobile Apps</h3>
-        <p class="service-card__desc">
-          Native-feeling Android and iOS apps with a backend and admin panel — bundled with a website.
-        </p>
+        <p class="service-card__desc">Native-feeling Android and iOS apps with a backend and admin panel — bundled with a website.</p>
         <ul class="service-card__benefits" role="list">
           <li>Android &amp; iOS build</li>
           <li>Push notifications</li>
           <li>Play Store &amp; App Store publishing</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="Mobile App">
-          Talk to Us
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="Mobile App">Talk to Us</a>
       </article>
-
-     
 
       <!-- 8. Website Maintenance -->
       <article class="service-card reveal" data-delay="3">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M14.7 6.3a4 4 0 015.6 5.6l-8.4 8.4a2 2 0 01-2.8 0L4.7 15.9a2 2 0 010-2.8l8.4-8.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/>
-          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a4 4 0 015.6 5.6l-8.4 8.4a2 2 0 01-2.8 0L4.7 15.9a2 2 0 010-2.8l8.4-8.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/></svg>
         </div>
         <h3 class="service-card__title">Website Maintenance</h3>
-        <p class="service-card__desc">
-          Ongoing updates, backups, and security so your site stays fast, safe, and online.
-        </p>
+        <p class="service-card__desc">Ongoing updates, backups, and security so your site stays fast, safe, and online.</p>
         <ul class="service-card__benefits" role="list">
           <li>Regular updates &amp; backups</li>
           <li>Security monitoring</li>
           <li>Priority support</li>
         </ul>
-        <a href="#contact" class="service-card__cta" data-service="Website Maintenance">
-          Get a Quote
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
+        <a href="#contact" class="service-card__cta" data-service="Website Maintenance">Get a Quote</a>
       </article>
 
     </div>
   </div>
 </section>
-    <!-- ===================== PRICING ===================== -->
+
+    <!-- ===================== PRICING (Kept as is) ===================== -->
 <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
   <div class="container">
     <header class="section-head section-head--center">
@@ -429,7 +323,6 @@
     </header>
 
     <div class="pricing-grid">
-      
       <!-- 01. Static Website -->
       <div class="pricing-card reveal">
         <div class="pricing-badge">Basic</div>
@@ -474,7 +367,7 @@
         </div>
       </div>
 
-      <!-- 03. WordPress Professional (Most Popular) -->
+      <!-- 03. WordPress Professional -->
       <div class="pricing-card pricing-card--popular reveal">
         <div class="pricing-badge pricing-badge--popular">Recommended</div>
         <h3 class="pricing-name">WordPress Professional</h3>
@@ -520,7 +413,6 @@
           <a href="#contact" class="btn btn-outline-dark btn-full price-card__cta" data-service="Custom Web + Mobile Apps">Request a Quote <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
-
     </div>
 
     <!-- Important Terms Section -->
@@ -538,28 +430,23 @@
         <li>Final payment and milestone terms will be mentioned in the project agreement.</li>
       </ul>
     </div>
-
   </div>
 </section>
 
    <!-- ===================== PORTFOLIO ===================== -->
 <section class="portfolio" id="portfolio">
   <div class="container">
-
     <header class="section-head section-head--center reveal">
       <p class="section-eyebrow">Our work</p>
       <h2 class="section-title">Projects we've designed &amp; built</h2>
       <p class="section-lead">
         A selection of builds across business sites, e-commerce, web apps and mobile.
         <span class="portfolio__demo-note">
-          <strong>Note:</strong> samples marked <em>Demo</em> are demonstration projects used to
-          illustrate our work style — they are not real client engagements. Projects marked
-          <em>Live</em> are real, deployed builds.
+          <strong>Note:</strong> samples marked <em>Demo</em> are demonstration projects used to illustrate our work style — they are not real client engagements. Projects marked <em>Live</em> are real, deployed builds.
         </span>
       </p>
     </header>
 
-    <!-- Filter bar -->
     <div class="portfolio__filters reveal" role="tablist" aria-label="Portfolio categories">
       <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
       <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">Business</button>
@@ -569,288 +456,167 @@
       <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile Apps</button>
     </div>
 
-    <!-- Grid -->
     <div class="portfolio__grid" id="portfolio-grid">
-
       <!-- 1. LIVE PROJECT · Al-Rizq Restaurant -->
       <article class="project-card reveal" data-category="business" data-live="true">
         <div class="project-card__media">
-          <a class="project-card__live-link"
-             href="https://al-rizq.netlify.app/"
-             target="_blank"
-             rel="noopener noreferrer"
-             aria-label="Visit the live Al-Rizq Restaurant website (opens in a new tab)">
+          <a class="project-card__live-link" href="https://al-rizq.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the live Al-Rizq Restaurant website (opens in a new tab)">
             <div class="project-thumb project-thumb--screenshot">
-              <img
-                class="project-thumb__img"
-                src="./Photos/p1ss1.jpeg"
-                alt="Screenshot of the Al-Rizq Restaurant homepage showing the charcoal-grilled kebab hero section and WhatsApp ordering call to action"
-                width="1280" height="800"
-                loading="lazy" decoding="async">
+              <img class="project-thumb__img" src="./Photos/p1ss1.jpeg" alt="Screenshot of the Al-Rizq Restaurant homepage showing the charcoal-grilled kebab hero section and WhatsApp ordering call to action" width="1280" height="800" loading="lazy" decoding="async">
             </div>
             <span class="project-card__overlay project-card__overlay--live">
               View live site
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6"
-                      stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </a>
           <span class="project-card__badge">Live</span>
         </div>
-
         <div class="project-card__body">
           <span class="project-card__cat">Business Website</span>
           <h3 class="project-card__title">Al-Rizq Restaurant</h3>
-          <p class="project-card__desc">
-            Single-page restaurant site for a Mughlai &amp; North Indian kitchen in Kalkaji, New Delhi —
-            charcoal-grill menu showcase, Google review highlights, and a build-your-order cart that
-            sends the order straight to the kitchen on WhatsApp.
-          </p>
+          <p class="project-card__desc">Single-page restaurant site for a Mughlai &amp; North Indian kitchen in Kalkaji, New Delhi — charcoal-grill menu showcase, Google review highlights, and a build-your-order cart that sends the order straight to the kitchen on WhatsApp.</p>
           <ul class="project-card__tags" aria-label="Project highlights">
             <li>Basic Plan</li>
             <li>Mobile-first</li>
             <li>WhatsApp ordering</li>
             <li>Delivery included</li>
           </ul>
-          <a class="project-card__link project-card__link--live"
-             href="https://al-rizq.netlify.app/"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a class="project-card__link project-card__link--live" href="https://al-rizq.netlify.app/" target="_blank" rel="noopener noreferrer">
             Visit live site
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
-                    stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
       </article>
 
-            <!-- 2. LIVE PROJECT · Pharmacy Management System -->
+      <!-- 2. LIVE PROJECT · Pharmacy Management System -->
       <article class="project-card reveal" data-delay="1" data-category="webapp" data-live="true">
         <div class="project-card__media">
-          <!-- Custom Slider Container -->
           <div class="project-slider">
             <img class="project-thumb__img slide" src="./Photos/p2ss1.jpeg" alt="Pharmacy Dashboard Overview" loading="lazy">
             <img class="project-thumb__img slide" src="./Photos/p2ss2.jpeg" alt="Inventory Management" loading="lazy">
             <img class="project-thumb__img slide" src="./Photos/p2ss3.jpeg" alt="Billing and Invoices" loading="lazy">
             <img class="project-thumb__img slide" src="./Photos/p2ss4.jpeg" alt="Sales Reports" loading="lazy">
           </div>
-          
           <span class="project-card__badge">Live Software</span>
         </div>
-
         <div class="project-card__body">
           <span class="project-card__cat">Custom Web App</span>
           <h3 class="project-card__title">Pharmacy Management System</h3>
-          <p class="project-card__desc">
-            A comprehensive internal software built for a medical store. It includes real-time inventory tracking, 
-            expiry date alerts, automated billing, and detailed sales reporting dashboards.
-          </p>
+          <p class="project-card__desc">A comprehensive internal software built for a medical store. It includes real-time inventory tracking, expiry date alerts, automated billing, and detailed sales reporting dashboards.</p>
           <ul class="project-card__tags" aria-label="Project highlights">
             <li>Enterprise Plan</li>
             <li>Role-based Auth</li>
             <li>Database Integration</li>
             <li>Admin Dashboard</li>
           </ul>
-          <span class="project-card__link">
-            Private Client Project (NDA)
-          </span>
+          <span class="project-card__link">Private Client Project (NDA)</span>
         </div>
       </article>
 
-
-      <!-- 3. WordPress (Demo) -->
+      <!-- 3-7. Demos (Kept same) -->
       <article class="project-card reveal" data-delay="2" data-category="wordpress">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--wordpress" aria-hidden="true">
-            <div class="thumb-bar">
-              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-              <span class="thumb-url">demo-blog.build</span>
-            </div>
-            <div class="thumb-body">
-              <div class="thumb-grid">
-                <div class="thumb-tile"></div>
-                <div class="thumb-tile"></div>
-                <div class="thumb-tile"></div>
-                <div class="thumb-tile"></div>
-              </div>
-              <div class="thumb-line"></div>
-              <div class="thumb-line short"></div>
-            </div>
+            <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-blog.build</span></div>
+            <div class="thumb-body"><div class="thumb-grid"><div class="thumb-tile"></div><div class="thumb-tile"></div><div class="thumb-tile"></div><div class="thumb-tile"></div></div><div class="thumb-line"></div><div class="thumb-line short"></div></div>
           </div>
           <span class="project-card__overlay">Demo preview</span>
         </div>
         <div class="project-card__body">
           <span class="project-card__cat">WordPress</span>
           <h3 class="project-card__title">Demo · Editorial Blog</h3>
-          <p class="project-card__desc">
-            Custom WordPress theme with category browsing, author pages and
-            clean reading typography.
-          </p>
-          <span class="project-card__link" aria-disabled="true">
-            Demo — no live link
-          </span>
+          <p class="project-card__desc">Custom WordPress theme with category browsing, author pages and clean reading typography.</p>
+          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
         </div>
       </article>
 
-      <!-- 4. E-commerce (Demo) -->
       <article class="project-card reveal" data-delay="3" data-category="ecommerce">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--ecommerce" aria-hidden="true">
-            <div class="thumb-bar">
-              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-              <span class="thumb-url">demo-store.build</span>
-            </div>
-            <div class="thumb-body">
-              <div class="thumb-products">
-                <div class="thumb-product"></div>
-                <div class="thumb-product"></div>
-                <div class="thumb-product"></div>
-              </div>
-              <div class="thumb-line"></div>
-              <div class="thumb-btn"></div>
-            </div>
+            <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-store.build</span></div>
+            <div class="thumb-body"><div class="thumb-products"><div class="thumb-product"></div><div class="thumb-product"></div><div class="thumb-product"></div></div><div class="thumb-line"></div><div class="thumb-btn"></div></div>
           </div>
           <span class="project-card__overlay">Demo preview</span>
         </div>
         <div class="project-card__body">
           <span class="project-card__cat">E-commerce</span>
           <h3 class="project-card__title">Demo · Fashion Store</h3>
-          <p class="project-card__desc">
-            WooCommerce concept store with category filters, quick add-to-cart and a
-            mobile-first checkout.
-          </p>
-          <span class="project-card__link" aria-disabled="true">
-            Demo — no live link
-          </span>
+          <p class="project-card__desc">WooCommerce concept store with category filters, quick add-to-cart and a mobile-first checkout.</p>
+          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
         </div>
       </article>
 
-      <!-- 5. Web App (Demo) -->
       <article class="project-card reveal" data-delay="4" data-category="webapp">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--webapp" aria-hidden="true">
-            <div class="thumb-bar">
-              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-              <span class="thumb-url">demo-dashboard.build</span>
-            </div>
-            <div class="thumb-body thumb-body--dash">
-              <div class="thumb-dash-side"></div>
-              <div class="thumb-dash-main">
-                <div class="thumb-dash-card"></div>
-                <div class="thumb-dash-card"></div>
-                <div class="thumb-dash-chart"></div>
-              </div>
-            </div>
+            <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-dashboard.build</span></div>
+            <div class="thumb-body thumb-body--dash"><div class="thumb-dash-side"></div><div class="thumb-dash-main"><div class="thumb-dash-card"></div><div class="thumb-dash-card"></div><div class="thumb-dash-chart"></div></div></div>
           </div>
           <span class="project-card__overlay">Demo preview</span>
         </div>
         <div class="project-card__body">
           <span class="project-card__cat">Web Application</span>
           <h3 class="project-card__title">Demo · Admin Dashboard</h3>
-          <p class="project-card__desc">
-            Sample authenticated dashboard concept with data tables, filters and
-            role-based access.
-          </p>
-          <span class="project-card__link" aria-disabled="true">
-            Demo — no live link
-          </span>
+          <p class="project-card__desc">Sample authenticated dashboard concept with data tables, filters and role-based access.</p>
+          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
         </div>
       </article>
 
-      <!-- 6. Mobile (Demo) -->
       <article class="project-card reveal" data-delay="5" data-category="mobile">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--mobile" aria-hidden="true">
-            <div class="thumb-phone">
-              <div class="thumb-notch"></div>
-              <div class="thumb-phone-body">
-                <div class="thumb-phone-line"></div>
-                <div class="thumb-phone-line short"></div>
-                <div class="thumb-phone-card"></div>
-                <div class="thumb-phone-btn"></div>
-              </div>
-            </div>
+            <div class="thumb-phone"><div class="thumb-notch"></div><div class="thumb-phone-body"><div class="thumb-phone-line"></div><div class="thumb-phone-line short"></div><div class="thumb-phone-card"></div><div class="thumb-phone-btn"></div></div></div>
           </div>
           <span class="project-card__overlay">Demo preview</span>
         </div>
         <div class="project-card__body">
           <span class="project-card__cat">Mobile App</span>
           <h3 class="project-card__title">Demo · Booking App UI</h3>
-          <p class="project-card__desc">
-            Mobile booking flow concept with login, calendar, confirmation and
-            push-notification states.
-          </p>
-          <span class="project-card__link" aria-disabled="true">
-            Demo — no live link
-          </span>
+          <p class="project-card__desc">Mobile booking flow concept with login, calendar, confirmation and push-notification states.</p>
+          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
         </div>
       </article>
 
-      <!-- 7. Business (Demo) -->
       <article class="project-card reveal" data-delay="6" data-category="business">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--business-alt" aria-hidden="true">
-            <div class="thumb-bar">
-              <span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span>
-              <span class="thumb-url">demo-agency.build</span>
-            </div>
-            <div class="thumb-body">
-              <div class="thumb-hero-alt"></div>
-              <div class="thumb-line"></div>
-              <div class="thumb-line short"></div>
-              <div class="thumb-row">
-                <div class="thumb-tile"></div>
-                <div class="thumb-tile"></div>
-              </div>
-            </div>
+            <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-agency.build</span></div>
+            <div class="thumb-body"><div class="thumb-hero-alt"></div><div class="thumb-line"></div><div class="thumb-line short"></div><div class="thumb-row"><div class="thumb-tile"></div><div class="thumb-tile"></div></div></div>
           </div>
           <span class="project-card__overlay">Demo preview</span>
         </div>
         <div class="project-card__body">
           <span class="project-card__cat">Business Website</span>
           <h3 class="project-card__title">Demo · Consultant Landing</h3>
-          <p class="project-card__desc">
-            One-page consultant site with services, testimonials and a multi-step
-            contact form concept.
-          </p>
-          <span class="project-card__link" aria-disabled="true">
-            Demo — no live link
-          </span>
+          <p class="project-card__desc">One-page consultant site with services, testimonials and a multi-step contact form concept.</p>
+          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
         </div>
       </article>
-
     </div>
 
-    <!-- Bottom CTA -->
     <div class="portfolio__cta reveal">
       <p>Want to be our next case study?</p>
       <a href="#contact" class="btn btn--primary btn--lg">
-        Start Your Project
-        <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        Get Your Free Audit
+        <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
-
   </div>
 </section>
-        <!-- ===================== WHY CHOOSE US (id="about") ===================== -->
+
+    <!-- ===================== WHY CHOOSE US (Updated) ===================== -->
    <section class="why" id="about">
   <div class="container why__inner">
     <div class="why__head">
       <p class="section-eyebrow reveal">Why choose us</p>
       <h2 class="section-title reveal" data-delay="1">
-        A studio that builds it,<br>then stays around.
+        We fix what others miss.
       </h2>
       <p class="section-lead reveal" data-delay="2">
-        We're not a template marketplace and not a freelancer who disappears mid-project.
-        You work directly with the people designing and building your site — from the first
-        call to long after launch.
+        Most agencies just build a website and leave. We start by auditing your current online presence to find exactly why you aren't getting customers — then we build the solution.
       </p>
       <a href="#contact" class="btn btn--primary btn--lg reveal" data-delay="3" style="margin-top:1.5rem;">
-        Book a Free Consultation
+        Claim Your Free Audit
         <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -862,8 +628,8 @@
         <span class="why__icon" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </span>
-        <h3 class="why__title">Transparent starting prices</h3>
-        <p class="why__desc">Our packages start from ₹4,999 with clear written quotes. You'll know exactly what you're paying for before we begin.</p>
+        <h3 class="why__title">Actionable Recommendations</h3>
+        <p class="why__desc">We don't just give you a report. We give you the top 3 things to fix immediately to start seeing results.</p>
       </li>
       <li class="why__item reveal" data-delay="2">
         <span class="why__icon" aria-hidden="true">
@@ -955,8 +721,7 @@
           <p class="section-eyebrow">Technology</p>
           <h2 class="section-title">Proven, modern, and maintainable</h2>
           <p class="section-lead">
-            We use widely supported tools chosen for reliability, performance and long-term
-            support — not the trendiest thing this week.
+            We use widely supported tools chosen for reliability, performance and long-term support — not the trendiest thing this week.
           </p>
         </header>
 
@@ -984,18 +749,14 @@
       <p class="section-eyebrow">Client feedback</p>
       <h2 class="section-title">What clients say</h2>
       <p class="section-lead">
-        <strong>Verified Google reviews.</strong> Real feedback from our clients, 
-        pulled directly from our Google Business Profile.
+        <strong>Verified Google reviews.</strong> Real feedback from our clients, pulled directly from our Google Business Profile.
       </p>
     </header>
 
-    <!-- Added a wrapper for better spacing and alignment -->
     <div class="testimonials__widget-wrapper reveal">
-      <!-- Pinpraise review widget -->
       <div data-pinpraise-widget="jre5db9b8vgyfapp"></div>
       <script src="https://pinpraise.com/assets/widget/pinpraise-widget.min.js" async></script>
     </div>
-    
   </div>
 </section>
 
@@ -1006,34 +767,28 @@
       <p class="section-eyebrow reveal">FAQ</p>
       <h2 class="section-title reveal" data-delay="1">Questions before you decide</h2>
       <p class="section-lead reveal" data-delay="2">
-        The honest answers to the questions we hear most often. Still unsure?
-        Message us on WhatsApp — a real person replies.
+        The honest answers to the questions we hear most often. Still unsure? Message us on WhatsApp — a real person replies.
       </p>
     </div>
 
     <div class="faq__list" id="faq-list">
-
       <details class="faq__item reveal">
         <summary class="faq__q">
-          <span>What does a website cost?</span>
+          <span>Is the Growth Audit really free?</span>
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          Our packages start from ₹4,999 for a Static Website, ₹11,999 for WordPress Starter, 
-          ₹19,999 for WordPress Professional, and ₹99,999 for Custom Web + Mobile Apps. 
-          The final cost depends on your exact requirements — you get a written quote after a short call.
+          Yes, 100% free with no obligation. We provide a short report with your website review, Google profile audit, and 3 actionable recommendations. If you want us to implement them, we can quote you. If not, you keep the report.
         </p></div>
       </details>
 
       <details class="faq__item reveal" data-delay="1">
         <summary class="faq__q">
-          <span>Is domain and hosting included?</span>
+          <span>What does a website cost?</span>
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          Domain and hosting charges are separate unless explicitly mentioned in the package. 
-          Typically, a domain costs ₹500–₹1,500/year and hosting ₹2,000–₹6,000/year depending on the plan. 
-          We help you purchase and set them up in your own name.
+          Our packages start from ₹4,999 for a Static Website, ₹11,999 for WordPress Starter, ₹19,999 for WordPress Professional, and ₹99,999 for Custom Web + Mobile Apps. The final cost depends on your exact requirements.
         </p></div>
       </details>
 
@@ -1043,8 +798,7 @@
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          Static websites go live in about 3–5 working days. WordPress sites take 7–10 working days. 
-          Custom web applications and mobile apps are quoted per scope after discovery.
+          Static websites go live in about 3–5 working days. WordPress sites take 7–10 working days. Custom web applications and mobile apps are quoted per scope after discovery.
         </p></div>
       </details>
 
@@ -1054,67 +808,17 @@
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          You do — entirely. Domain, code, database and every account are handed over 
-          in your name once the project is paid for. We don't lock you into a proprietary system.
+          You do — entirely. Domain, code, database and every account are handed over in your name once the project is paid for. We don't lock you into a proprietary system.
         </p></div>
       </details>
 
       <details class="faq__item reveal">
-        <summary class="faq__q">
-          <span>How many revisions do I get?</span>
-          <span class="faq__icon" aria-hidden="true"></span>
-        </summary>
-        <div class="faq__a"><p>
-          Two full revision rounds at the design stage and two rounds of minor fixes 
-          after development. We encourage you to iterate early, as design changes are 
-          much easier than post-launch code changes.
-        </p></div>
-      </details>
-
-      <details class="faq__item reveal" data-delay="1">
         <summary class="faq__q">
           <span>Do you offer support after launch?</span>
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          Yes — our WordPress Professional and Enterprise packages include 30-day post-launch support. 
-          For other packages, we offer ongoing monthly maintenance plans covering updates, backups, and priority help.
-        </p></div>
-      </details>
-
-      <details class="faq__item reveal" data-delay="2">
-        <summary class="faq__q">
-          <span>Will I be able to update my website myself?</span>
-          <span class="faq__icon" aria-hidden="true"></span>
-        </summary>
-        <div class="faq__a"><p>
-          If you choose a WordPress package, yes! We hand it over with a short walkthrough 
-          so your team can edit text, swap images, and publish posts easily. 
-          Static websites require a developer to make major text/code changes.
-        </p></div>
-      </details>
-
-      <details class="faq__item reveal" data-delay="3">
-        <summary class="faq__q">
-          <span>How do payments work?</span>
-          <span class="faq__icon" aria-hidden="true"></span>
-        </summary>
-        <div class="faq__a"><p>
-          Typically, we require 50% advance to begin the project and 50% before the final launch. 
-          Payments can be made via UPI, bank transfer, or card. For enterprise applications, 
-          milestone-based payments can be arranged.
-        </p></div>
-      </details>
-
-      <details class="faq__item reveal">
-        <summary class="faq__q">
-          <span>Do I need to provide the content and images?</span>
-          <span class="faq__icon" aria-hidden="true"></span>
-        </summary>
-        <div class="faq__a"><p>
-          Yes, unless content creation is specifically included in your package. You will need to 
-          provide the text, images, and branding. If you don't have these ready, we can recommend 
-          professional copywriters and designers (charged separately).
+          Yes — our WordPress Professional and Enterprise packages include 30-day post-launch support. For other packages, we offer ongoing monthly maintenance plans covering updates, backups, and priority help.
         </p></div>
       </details>
 
@@ -1124,29 +828,54 @@
           <span class="faq__icon" aria-hidden="true"></span>
         </summary>
         <div class="faq__a"><p>
-          No hidden charges from our side. However, third-party costs like premium plugin licenses, 
-          payment gateway transaction fees, app store developer fees (Google Play/Apple), and taxes 
-          are extra and will be listed transparently in your quote.
+          No hidden charges from our side. However, third-party costs like premium plugin licenses, payment gateway transaction fees, app store developer fees, and taxes are extra and will be listed transparently in your quote.
         </p></div>
       </details>
-
     </div>
   </div>
 </section>
 
-    <!-- ===================== CONTACT ===================== -->
+  <!-- ===================== CONTACT (Growth Audit) ===================== -->
 <section class="contact" id="contact">
   <div class="container contact__inner">
+    
+    <!-- Left Side: The Value Pitch -->
     <div class="contact__copy">
-      <p class="section-eyebrow reveal">Get in touch</p>
-      <h2 class="section-title reveal" data-delay="1">Tell us about your project</h2>
+      <p class="section-eyebrow reveal">Free Business Growth Audit</p>
+      <h2 class="section-title reveal" data-delay="1">Find out exactly how to get more customers online.</h2>
       <p class="section-lead reveal" data-delay="2">
-        Share a few details and we'll reply with a plan and an exact quote — usually
-        within one business day. No obligation, no spam.
+        Stop guessing why your website isn't bringing in business. We will analyze your online presence and send you a personalized report.
       </p>
 
+      <!-- The 5 Deliverables -->
+      <div class="audit-deliverables reveal" data-delay="3">
+        <h3 class="audit-title">What you will receive (100% Free):</h3>
+        <ul class="audit-list">
+          <li>
+            <span class="audit-icon">✓</span>
+            <div><strong>Website Performance Review:</strong> Speed, mobile responsiveness, and conversion flaws.</div>
+          </li>
+          <li>
+            <span class="audit-icon">✓</span>
+            <div><strong>Google Business Profile Audit:</strong> Fix gaps in your GMB listing to get found on Maps.</div>
+          </li>
+          <li>
+            <span class="audit-icon">✓</span>
+            <div><strong>Local SEO Improvement Suggestions:</strong> Keywords you are missing out on.</div>
+          </li>
+          <li>
+            <span class="audit-icon">✓</span>
+            <div><strong>Competitor Visibility Analysis:</strong> See what your top competitors are doing right.</div>
+          </li>
+          <li>
+            <span class="audit-icon">✓</span>
+            <div><strong>3 Actionable Recommendations:</strong> The exact steps you need to take to grow.</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Keep Contact Details Below -->
       <ul class="contact__meta reveal" data-delay="3" role="list">
-        <!-- Email -->
         <li>
           <span class="contact__meta-icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.6"/><path d="M4 6l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1156,19 +885,6 @@
             <a href="mailto:hello@gulikaglobal.com">hello@gulikaglobal.com</a>
           </div>
         </li>
-
-        <!-- Phone Etawah -->
-        <li>
-          <span class="contact__meta-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          </span>
-          <div>
-            <strong>Phone (Etawah)</strong>
-            <a href="tel:+919997230939">+91 99972 30939</a>
-          </div>
-        </li>
-
-        <!-- Phone Jhansi -->
         <li>
           <span class="contact__meta-icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
@@ -1178,149 +894,116 @@
             <a href="tel:+918953240719">+91 89532 40719</a>
           </div>
         </li>
-
-        <!-- WhatsApp -->
-        <li>
-          <span class="contact__meta-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          </span>
-          <div>
-            <strong>WhatsApp</strong>
-            <a href="https://wa.me/919997230939" target="_blank" rel="noopener" style="color: #22C55E; font-weight: 600;">Message us directly</a>
-          </div>
-        </li>
-
-        <!-- Hours -->
-        <li>
-          <span class="contact__meta-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          </span>
-          <div>
-            <strong>Hours</strong>
-            <span>Mon–Sat · 10am–7pm IST</span>
-          </div>
-        </li>
       </ul>
     </div>
 
-    <form class="contact-form" id="contact-form" novalidate>
-      <div class="form-row">
-        <div class="form-field">
-          <label for="name">Full Name <span aria-hidden="true">*</span></label>
-          <input type="text" id="name" name="name" autocomplete="name" required
-                 placeholder="e.g. Rahul Sharma" aria-describedby="err-name" />
-          <span class="form-error" id="err-name" role="alert"></span>
-        </div>
-        <div class="form-field">
-          <label for="email">Email Address <span aria-hidden="true">*</span></label>
-          <input type="email" id="email" name="email" autocomplete="email" required
-                 placeholder="e.g. rahul@gmail.com" aria-describedby="err-email" />
-          <span class="form-error" id="err-email" role="alert"></span>
-        </div>
-      </div>
+  <form class="contact-form" id="contact-form" novalidate>
+  <!-- HIDDEN INPUT: Catches which pricing card was clicked -->
+  <input type="hidden" id="selected_package" name="selected_package" value="">
 
-      <div class="form-row">
-        <div class="form-field">
-  <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
-  <!-- Restricted to exactly 10 digits -->
-  <input type="tel" id="phone" name="phone" autocomplete="tel" required
-         inputmode="numeric" placeholder="e.g. 9876543210" 
-         maxlength="10" minlength="10" 
-         aria-describedby="err-phone hint-phone" />
-  <span class="form-hint" id="hint-phone">Enter your 10-digit mobile number.</span>
-  <span class="form-error" id="err-phone" role="alert"></span>
-</div>
-        <div class="form-field">
-          <label for="business">Business Name</label>
-          <input type="text" id="business" name="business" autocomplete="organization"
-                 placeholder="e.g. Sharma Traders" aria-describedby="err-business" />
-          <span class="form-error" id="err-business" role="alert"></span>
-        </div>
-      </div>
+  <div class="form-row">
+    <div class="form-field">
+      <label for="name">Full Name <span aria-hidden="true">*</span></label>
+      <input type="text" id="name" name="name" autocomplete="name" required placeholder="e.g. Rahul Sharma" aria-describedby="err-name" />
+      <span class="form-error" id="err-name" role="alert"></span>
+    </div>
+    <div class="form-field">
+      <label for="email">Email Address <span aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" autocomplete="email" required placeholder="e.g. rahul@gmail.com" aria-describedby="err-email" />
+      <span class="form-error" id="err-email" role="alert"></span>
+    </div>
+  </div>
 
-      <div class="form-row">
-        <div class="form-field">
-          <label for="service">Service Type <span aria-hidden="true">*</span></label>
-          <select id="service" name="service" required aria-describedby="err-service">
-            <option value="">Select a service</option>
-            <option>Static Website</option>
-            <option>WordPress Development</option>
-            <option>E-commerce Store</option>
-            <option>Custom Web + Mobile Apps</option>
-            <option>Website Maintenance / SEO</option>
-          </select>
-          <span class="form-error" id="err-service" role="alert"></span>
-        </div>
-        <div class="form-field">
-          <label for="package">Package</label>
-          <select id="package" name="package" aria-describedby="err-package">
-            <option value="">Not sure yet</option>
-            <option value="Static Website">01. Static Website — from ₹4,999</option>
-            <option value="WordPress Starter">02. WordPress Starter — from ₹11,999</option>
-            <option value="WordPress Professional">03. WordPress Professional — from ₹19,999</option>
-            <option value="Custom Web + Mobile Apps">04. Custom Web + Mobile — from ₹99,999</option>
-          </select>
-          <span class="form-error" id="err-package" role="alert"></span>
-        </div>
-      </div>
+  <div class="form-row">
+    <div class="form-field">
+      <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel" required inputmode="numeric" placeholder="e.g. 9876543210" maxlength="10" minlength="10" aria-describedby="err-phone" />
+      <span class="form-error" id="err-phone" role="alert"></span>
+    </div>
+    <div class="form-field">
+      <label for="website">Business Website (Optional)</label>
+      <input type="url" id="website" name="website" placeholder="e.g. www.yourbusiness.com" aria-describedby="err-website" />
+      <span class="form-error" id="err-website" role="alert"></span>
+    </div>
+  </div>
 
-      <div class="form-field">
-        <label for="budget">Estimated Budget</label>
-        <select id="budget" name="budget">
-          <option value="">Not sure yet</option>
-          <option>Under ₹5,000</option>
-          <option>₹5,000 – ₹15,000</option>
-          <option>₹15,000 – ₹30,000</option>
-          <option>₹30,000 – ₹1,00,000</option>
-          <option>₹1,00,000+</option>
-        </select>
-      </div>
+  <div class="form-row">
+    <div class="form-field">
+      <label for="business_type">Business Type</label>
+      <select id="business_type" name="business_type">
+        <option value="">Select industry</option>
+        <option>Clinic / Doctor</option>
+        <option>Restaurant / Food</option>
+        <option>Retail / E-commerce</option>
+        <option>Real Estate</option>
+        <option>Service Provider</option>
+        <option>B2B / Corporate</option>
+        <option>Other</option>
+      </select>
+    </div>
+    
+    <div class="form-field">
+      <label for="budget">Estimated Budget <span aria-hidden="true">*</span></label>
+      <select id="budget" name="budget" required aria-describedby="err-budget">
+        <option value="">Select your budget</option>
+        <option>Under ₹5,000</option>
+        <option>₹5,000 - ₹15,000</option>
+        <option>₹15,000 - ₹30,000</option>
+        <option>₹30,000 - ₹1,00,000</option>
+        <option>₹1,00,000+</option>
+      </select>
+      <span class="form-error" id="err-budget" role="alert"></span>
+    </div>
+  </div>
 
-      <div class="form-field">
-        <label for="message">Project Description <span aria-hidden="true">*</span></label>
-        <textarea id="message" name="message" rows="5" required
-                  placeholder="Tell us what you're building (e.g., 'I need a 5-page website for my clinic with an appointment form')."
-                  aria-describedby="err-message hint-message"></textarea>
-        <span class="form-hint" id="hint-message">Minimum 20 characters — the more context, the better the quote.</span>
-        <span class="form-error" id="err-message" role="alert"></span>
-      </div>
+  <div class="form-field">
+    <label for="message">What is your biggest online challenge? <span aria-hidden="true">*</span></label>
+    <select id="message" name="message" required aria-describedby="err-message">
+      <option value="">Select your main challenge</option>
+      <option>I don't have a website yet.</option>
+      <option>My website looks outdated or slow.</option>
+      <option>I'm not getting enough traffic from Google.</option>
+      <option>I'm not showing up on Google Maps.</option>
+      <option>My website gets visitors, but no enquiries.</option>
+      <option>Other</option>
+    </select>
+    <span class="form-error" id="err-message" role="alert"></span>
+  </div>
 
-      <label class="form-consent">
-        <input type="checkbox" id="consent" name="consent" required
-               aria-describedby="err-consent" />
-        <span>I agree to be contacted about this enquiry.</span>
-      </label>
-      <span class="form-error" id="err-consent" role="alert"></span>
+  <div class="form-field">
+    <label for="details">Anything else we should know? (Optional)</label>
+    <textarea id="details" name="details" rows="2" placeholder="Briefly explain your goal..."></textarea>
+  </div>
 
-      <button type="submit" class="btn btn--primary btn--lg contact-form__submit">
-        <span class="contact-form__label">Send Enquiry</span>
-        <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <label class="form-consent">
+    <input type="checkbox" id="consent" name="consent" required aria-describedby="err-consent" />
+    <span>I agree to be contacted regarding my free audit.</span>
+  </label>
+  <span class="form-error" id="err-consent" role="alert"></span>
+
+  <!-- ADDED id="submit-btn" and disabled attribute -->
+  <button type="submit" class="btn btn--primary btn--lg contact-form__submit" id="submit-btn" disabled>
+    <span class="contact-form__label">Get My Free Audit</span>
+    <svg class="btn__arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  
+  <!-- SUCCESS POPUP MODAL -->
+  <div class="success-modal-overlay" id="success-modal" aria-hidden="true">
+    <div class="success-modal-box">
+      <div class="success-modal-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 6L9 17l-5-5"/>
         </svg>
-      </button>
-
-      <p class="contact-form__note">
-        Prefer to chat? <a href="https://wa.me/919997230939" target="_blank" rel="noopener">Message us on WhatsApp →</a>
-      </p>
-
-      <!-- Success state -->
-      <div class="contact-form__success" id="form-success" role="status" aria-live="polite" hidden>
-        <strong>Thanks — your enquiry has been received.</strong>
-        <p id="form-success-msg">
-          We'll reply to your email or WhatsApp, usually within one business day.
-        </p>
       </div>
+      <h3>Request Received!</h3>
+      <p>Thank you, <strong id="success-name">there</strong>. We are reviewing your details and will send your FREE Business Growth Audit within 24 hours.</p>
+      <button type="button" class="btn btn--primary" id="close-success-btn" style="width: 100%; margin-top: 1rem;">Got it, Thanks!</button>
+    </div>
+  </div>
+</form>
 
-      <!-- Error state -->
-      <div class="contact-form__error" id="form-failure" role="alert" hidden>
-        <strong>Submission couldn't be completed.</strong>
-        <p>
-          Please try again, or
-          <a href="https://wa.me/919997230939" target="_blank" rel="noopener">message us on WhatsApp</a>
-          — your answers are preserved in the message.
-        </p>
-      </div>
-    </form>
   </div>
 </section>
   </main>
@@ -1330,24 +1013,17 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <a href="#hero" class="brand brand--footer" aria-label="Gulika Global — home">
-          <span class="brand__mark" aria-hidden="true">
-             <img src="./logo.webp" alt="Gulika Global Enterprises Logo" class="brand__logo" />
-          </span>
+          <span class="brand__mark" aria-hidden="true"><img src="./logo.webp" alt="Gulika Global Enterprises Logo" class="brand__logo" /></span>
           <span class="brand__name">Gulika Global<span class="brand__accent">.</span></span>
         </a>
-        <p class="footer__tagline">
-          Premium websites and apps — built properly, priced honestly.
-        </p>
+        <p class="footer__tagline">Premium websites and apps — built properly, priced honestly.</p>
         
-        <!-- NEW: Address Section -->
         <div class="footer__address">
           <h4 class="footer__title" style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Head Office</h4>
           <p style="color: var(--text-on-dark-muted); font-size: 0.875rem; line-height: 1.6; max-width: 250px;">
-            Civil Lines, Near Elite Crossing,<br>
-            Jhansi, Uttar Pradesh 284001, India
+            Civil Lines, Near Elite Crossing,<br>Jhansi, Uttar Pradesh 284001, India
           </p>
         </div>
-
       </div>
 
       <nav class="footer__col" aria-label="Services">
@@ -1378,25 +1054,12 @@
         <h3 class="footer__title">Get in touch</h3>
         <ul role="list">
           <li><a href="mailto:hello@gulikaglobal.com">hello@gulikaglobal.com</a></li>
-          
-          <!-- NEW: 2 Phone Numbers for 2 Locations -->
-          <li>
-            <span style="font-size: 0.75rem; color: #94A3B8; display: block; margin-bottom: 2px;">Etawah</span>
-            <a href="tel:+919997230939">+91 99972 30939</a>
-          </li>
-          <li>
-            <span style="font-size: 0.75rem; color: #94A3B8; display: block; margin-bottom: 2px;">Jhansi</span>
-            <a href="tel:+918953240719">+91 89532 40719</a>
-          </li>
-          
-          <!-- Updated WhatsApp link (removed spaces from the number) -->
+          <li><span style="font-size: 0.75rem; color: #94A3B8; display: block; margin-bottom: 2px;">Etawah</span><a href="tel:+919997230939">+91 99972 30939</a></li>
+          <li><span style="font-size: 0.75rem; color: #94A3B8; display: block; margin-bottom: 2px;">Jhansi</span><a href="tel:+918953240719">+91 89532 40719</a></li>
           <li style="margin-top: 0.5rem;">
-            <a href="https://wa.me/919997230939" target="_blank" rel="noopener" style="color: var(--whatsapp); font-weight: 600;">
-              Message on WhatsApp →
-            </a>
+            <a href="https://wa.me/919997230939" target="_blank" rel="noopener" style="color: var(--whatsapp); font-weight: 600;">Message on WhatsApp →</a>
           </li>
         </ul>
-        
         <div class="footer__socials">
          <a href="https://linkedin.com/company/yourprofile" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
          <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
@@ -1416,21 +1079,15 @@
     </div>
   </footer>
 
-   <!-- WhatsApp floating button -->
-  <!-- Note: I fixed the wa.me link by removing the '+' and spaces, which breaks the URL -->
-  <a href="https://wa.me/919997230939?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20website%20project."
-     class="wa-fab" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M20.5 3.5A11 11 0 003.6 17.7L2 22l4.4-1.5A11 11 0 0020.5 3.5zM12 20a8 8 0 01-4-1.1l-.3-.2-2.6.9.9-2.5-.2-.3A8 8 0 1112 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.1-.3.1-.5 0a6.5 6.5 0 01-1.9-1.2 7 7 0 01-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006.9 11a4.8 4.8 0 001 2.6 11 11 0 004.2 3.7c.6.2 1.1.4 1.4.4a2.6 2.6 0 001.7-.5 1.5 1.5 0 00.5-1.1l-.1-.6z" fill="currentColor"/>
-    </svg>
+  <a href="https://wa.me/919997230939?text=Hi%2C%20I%27d%20like%20to%20claim%20my%20free%20business%20growth%20audit." class="wa-fab" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.5A11 11 0 003.6 17.7L2 22l4.4-1.5A11 11 0 0020.5 3.5zM12 20a8 8 0 01-4-1.1l-.3-.2-2.6.9.9-2.5-.2-.3A8 8 0 1112 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.1-.3.1-.5 0a6.5 6.5 0 01-1.9-1.2 7 7 0 01-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006.9 11a4.8 4.8 0 001 2.6 11 11 0 004.2 3.7c.6.2 1.1.4 1.4.4a2.6 2.6 0 001.7-.5 1.5 1.5 0 00.5-1.1l-.1-.6z" fill="currentColor"/></svg>
   </a>
-  </main>
 
-    <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
   <script src="assets/js/animations.js" defer></script>
   <script src="assets/js/services.js" defer></script>
-    <script src="assets/js/pricing.js" defer></script>
-    <script src="assets/js/portfolio.js" defer></script>
+  <script src="assets/js/pricing.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
   <script src="assets/js/faq.js" defer></script>
   <script src="assets/js/form.js" defer></script>
   <script src="assets/js/whatsapp.js" defer></script>

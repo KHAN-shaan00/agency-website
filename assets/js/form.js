@@ -1,4 +1,4 @@
-/* form.js — Formspree Integration & Validation */
+/* form.js — Formspree Integration & Validation (Growth Audit + Budget Version) */
 
 (function () {
   "use strict";
@@ -7,25 +7,10 @@
   if (!form) return;
 
   const FORMSPREE_ENDPOINT = "https://formspree.io/f/meagwvry"; 
-  const WA_NUMBER = "918953240719";
-
-  /* ---------- Pre-fill Logic ---------- */
-  try {
-    const savedService = sessionStorage.getItem("nf_selected_service");
-    const savedPackage = sessionStorage.getItem("nf_selected_package");
-    
-    if (savedService) form.elements.service.value = savedService;
-    
-    if (savedPackage) {
-      const opt = Array.from(form.elements.package.options)
-        .find((o) => o.value === savedPackage);
-      if (opt) form.elements.package.value = savedPackage;
-    }
-  } catch (_) { /* storage blocked */ }
+  const WA_NUMBER = "919997230939"; 
 
   /* ---------- Validation Rules ---------- */
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  // NAYA: Sirf exact 10 digit number allow karega
   const PHONE_RE = /^[0-9]{10}$/; 
 
   const rules = {
@@ -33,18 +18,34 @@
     email: { test: (v) => EMAIL_RE.test(v.trim()), msg: "Please enter a valid email address." },
     phone: { 
       test: (v) => {
-        // Spaces ya hyphen hata kar sirf digits check karega
         const cleanNumber = v.trim().replace(/\D/g, '');
         return PHONE_RE.test(cleanNumber);
       },
       msg: "Please enter a valid 10-digit mobile number."
     },
-    service: { test: (v) => v.trim() !== "", msg: "Please choose a service." },
-    message: { test: (v) => v.trim().length >= 20, msg: "Please describe your project in at least 20 characters." },
+    budget: { test: (v) => v.trim() !== "", msg: "Please select an estimated budget." },
+    message: { test: (v) => v.trim() !== "", msg: "Please select your main challenge." },
     consent: { test: (_, el) => el.checked, msg: "Please agree to be contacted." },
   };
 
-  const REQUIRED = ["name", "email", "phone", "service", "message", "consent"];
+  const REQUIRED = ["name", "email", "phone", "budget", "message", "consent"];
+
+  /* ---------- Submit Button State Logic ---------- */
+  const consentCheckbox = form.elements["consent"];
+  const submitBtn = document.getElementById("submit-btn");
+
+  if (consentCheckbox && submitBtn) {
+    consentCheckbox.addEventListener("change", (e) => {
+      // Enable button if checked, disable if unchecked
+      submitBtn.disabled = !e.target.checked;
+      
+      // Remove invalid visual state if they check it
+      if (e.target.checked) {
+        consentCheckbox.closest('.form-consent').classList.remove('is-invalid');
+        setError("consent", ""); 
+      }
+    });
+  }
 
   /* ---------- Helpers ---------- */
   function setError(name, msg) {
@@ -76,17 +77,35 @@
     return ok;
   }
 
+  // Attach live validation to fields
   Object.keys(rules).forEach((name) => {
     const field = form.elements[name];
     if (!field) return;
     field.addEventListener("blur", () => validateField(name));
     field.addEventListener("input", () => {
-      // Sirf numbers type karne de phone field mein
       if (name === 'phone') {
         field.value = field.value.replace(/[^0-9]/g, '').slice(0, 10);
       }
       if (field.getAttribute("aria-invalid") === "true") validateField(name);
     });
+    
+    // Validate on change for dropdowns (budget, message)
+    if (field.tagName === "SELECT") {
+      field.addEventListener("change", () => validateField(name));
+    }
+  });
+
+  // Catch "Enter" key if button is disabled
+  form.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && e.target.tagName !== "TEXTAREA") {
+      if (submitBtn.disabled) {
+        e.preventDefault();
+        setError("consent", "Please check the box to agree before submitting.");
+        consentCheckbox.closest('.form-consent').classList.add('is-invalid');
+        consentCheckbox.focus();
+        consentCheckbox.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
   });
 
   function setBusy(busy) {
@@ -95,21 +114,36 @@
     if (busy) {
       btn.setAttribute("aria-busy", "true");
       btn.setAttribute("disabled", "disabled");
-      label.textContent = "Sending…";
+      label.textContent = "Sending Request…";
     } else {
       btn.removeAttribute("aria-busy");
-      btn.removeAttribute("disabled");
-      label.textContent = "Send Enquiry";
+      // Re-enable based on consent state after processing
+      if (consentCheckbox) btn.disabled = !consentCheckbox.checked;
+      label.textContent = "Get My Free Audit";
     }
   }
 
   function showSuccess() {
-    const panel = document.getElementById("form-success");
-    const failure = document.getElementById("form-failure");
-    if (failure) failure.hidden = true;
-    if (panel) {
-      panel.hidden = false;
-      panel.scrollIntoView({ behavior: "smooth", block: "center" });
+    const overlay = document.getElementById("success-modal");
+    const nameSpan = document.getElementById("success-name");
+    const closeBtn = document.getElementById("close-success-btn");
+    
+    const userName = form.elements["name"].value.trim().split(" ")[0] || "there";
+    
+    if (nameSpan) nameSpan.textContent = userName;
+    if (overlay) {
+      overlay.classList.add("is-active");
+      overlay.setAttribute("aria-hidden", "false");
+    }
+
+    if (closeBtn) {
+      const newCloseBtn = closeBtn.cloneNode(true);
+      closeBtn.parentNode.replaceChild(newCloseBtn, closeBtn);
+      
+      newCloseBtn.addEventListener("click", () => {
+        overlay.classList.remove("is-active");
+        overlay.setAttribute("aria-hidden", "true");
+      });
     }
   }
 
@@ -120,7 +154,7 @@
     
     if (panel) {
       if (!isFallback) {
-        panel.innerHTML = `<strong>Network error.</strong><p>We couldn't send your email. Please try again.</p>`;
+        panel.innerHTML = `<strong>Network error.</strong><p>We couldn't send your request. Please try again.</p>`;
       }
       panel.hidden = false;
       panel.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -134,36 +168,39 @@
     if (f) f.hidden = true;
   }
 
+  /* ---------- Data Collection ---------- */
   function collectData() {
     const fd = new FormData(form);
     return {
       name: (fd.get("name") || "").toString().trim(),
       email: (fd.get("email") || "").toString().trim(),
       phone: (fd.get("phone") || "").toString().trim(),
-      business: (fd.get("business") || "").toString().trim(),
-      service: (fd.get("service") || "").toString().trim(),
-      package: (fd.get("package") || "").toString().trim(),
+      website: (fd.get("website") || "").toString().trim(),
+      business_type: (fd.get("business_type") || "").toString().trim(),
       budget: (fd.get("budget") || "").toString().trim(),
       message: (fd.get("message") || "").toString().trim(),
+      details: (fd.get("details") || "").toString().trim(),
+      selected_package: (fd.get("selected_package") || "").toString().trim()
     };
   }
 
   function buildWhatsAppText(data) {
     const lines = [
-      `Hi! New project enquiry.`,
+      `Hi! I want to claim my FREE Business Growth Audit.`,
       `Name: ${data.name}`,
       `Email: ${data.email}`,
       `Phone: ${data.phone}`,
-      data.business ? `Business: ${data.business}` : null,
-      `Service: ${data.service}`,
-      data.package ? `Package: ${data.package}` : null,
-      data.budget ? `Budget: ${data.budget}` : null,
-      `Project: ${data.message}`
+      data.website ? `Current Website: ${data.website}` : `Current Website: None`,
+      data.business_type ? `Business Type: ${data.business_type}` : null,
+      `Estimated Budget: ${data.budget}`,
+      data.selected_package ? `Interested Package: ${data.selected_package}` : null,
+      `Main Challenge: ${data.message}`,
+      data.details ? `Details: ${data.details}` : null
     ].filter(Boolean);
     return lines.join("\n");
   }
 
-  /* ---------- Submit ---------- */
+  /* ---------- Submit Handler ---------- */
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     clearMessages();
@@ -186,7 +223,7 @@
       showFailure(true);
       const failure = document.getElementById("form-failure");
       if (failure) {
-        failure.innerHTML = `<strong>Formspree Endpoint is not configured.</strong><p>Your enquiry has been opened in WhatsApp instead.</p>`;
+        failure.innerHTML = `<strong>Formspree Endpoint is not configured.</strong><p>Your audit request has been opened in WhatsApp instead.</p>`;
       }
       setBusy(false);
       return;
@@ -196,7 +233,18 @@
       const res = await fetch(FORMSPREE_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          "Name": data.name,
+          "Email": data.email,
+          "Phone": data.phone,
+          "Website URL": data.website || "Not provided",
+          "Business Type": data.business_type || "Not provided",
+          "Estimated Budget": data.budget,
+          "Interested Package": data.selected_package || "Not sure / Just browsing",
+          "Main Challenge": data.message,
+          "Extra Details": data.details || "None",
+          "_subject": `Audit Request: ${data.name} (${data.budget})`
+        }),
       });
 
       if (!res.ok) throw new Error("Formspree failed");
@@ -204,8 +252,9 @@
       form.reset();
       showSuccess();
       
-      sessionStorage.removeItem("nf_selected_service");
-      sessionStorage.removeItem("nf_selected_package");
+      // Reset button state after form reset
+      if (submitBtn) submitBtn.disabled = true;
+      if (consentCheckbox) consentCheckbox.closest('.form-consent').classList.remove('is-invalid');
 
     } catch (err) {
       showFailure();
