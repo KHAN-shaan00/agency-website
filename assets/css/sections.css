@@ -1721,6 +1721,81 @@ h1.reveal, h2.reveal {
   aspect-ratio: 16 / 10;
   border-bottom: 1px solid var(--border);
 }
+/* =========================================================
+   COMING SOON — badge, overlay & disabled link
+   ========================================================= */
+
+.project-card__badge--soon { background: #d97706; }
+
+.project-card__overlay--soon {
+  background: rgba(217, 119, 6, 0.92);
+  color: #fff;
+}
+@media (hover: none) {
+  .project-card__overlay--soon { transform: translateY(0); }
+}
+
+.project-card[data-coming-soon="true"] .project-card__link {
+  padding: 0.45rem 0.85rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  cursor: default;
+}
+
+/* =========================================================
+   RESPONSIVE — slider & cards
+   ========================================================= */
+
+/* Slider images already use object-fit: cover, but pin them so
+   non-square screenshots never stretch on narrow viewports. */
+.project-slider .slide {
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* The 3-image "coming soon" slider runs a shorter loop (3 x 4s) */
+.project-slider--soon .slide { animation-duration: 12s; }
+.project-slider--soon .slide:nth-child(1) { animation-delay: 0s; }
+.project-slider--soon .slide:nth-child(2) { animation-delay: 4s; }
+.project-slider--soon .slide:nth-child(3) { animation-delay: 8s; }
+
+/* Hide the extra 4th-slide delay rule for the 3-slide variant */
+.project-slider--soon .slide:nth-child(4) { animation-delay: 0s; }
+
+/* Mobile: give the media a taller ratio so UI screenshots stay legible */
+@media (max-width: 640px) {
+  .project-card:first-child .project-card__media { aspect-ratio: 4 / 3; }
+  .project-card__media { aspect-ratio: 4 / 3; }
+  .project-card__body { padding: 1.25rem; }
+  .project-card__tags { margin-bottom: 0.9rem; }
+  .project-card__badge { top: 8px; right: 8px; font-size: 0.625rem; padding: 0.2rem 0.5rem; }
+}
+
+/* Tablet+: two-column grid so cards don't stretch full-width */
+@media (min-width: 768px) {
+  .portfolio__grid { grid-template-columns: repeat(2, 1fr); }
+  /* Featured first card spans both columns */
+  .project-card:first-child { grid-column: 1 / -1; }
+  .project-card:first-child .project-card__media { aspect-ratio: 16 / 8; }
+}
+
+/* Desktop: three columns, featured card still full-width */
+@media (min-width: 1024px) {
+  .portfolio__grid { grid-template-columns: repeat(3, 1fr); }
+  .project-card:first-child { grid-column: 1 / -1; }
+  .project-card:first-child .project-card__media { aspect-ratio: 16 / 7; }
+}
+
+/* Respect reduced-motion: stop the slider auto-play */
+@media (prefers-reduced-motion: reduce) {
+  .project-slider .slide {
+    animation: none;
+    opacity: 0;
+  }
+  .project-slider .slide:first-child { opacity: 1; }
+  .project-thumb__img { transition: none; }
+}
 
 /* =========================================================
    7. WHY CHOOSE US

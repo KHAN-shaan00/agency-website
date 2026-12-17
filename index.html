@@ -513,7 +513,7 @@
   </div>
 </section>
 
-   <!-- ===================== PORTFOLIO ===================== -->
+<!-- ===================== PORTFOLIO ===================== -->
 <section class="portfolio" id="portfolio">
   <div class="container">
     <header class="section-head section-head--center reveal">
@@ -522,7 +522,7 @@
       <p class="section-lead">
         A selection of builds across business sites, e-commerce, web apps and mobile.
         <span class="portfolio__demo-note">
-          <strong>Note:</strong> samples marked <em>Demo</em> are demonstration projects used to illustrate our work style — they are not real client engagements. Projects marked <em>Live</em> are real, deployed builds.
+          <strong>Note:</strong> samples marked <em>Demo</em> are demonstration projects used to illustrate our work style — they are not real client engagements. Projects marked <em>Live</em> are real, deployed builds. <em>Coming soon</em> marks apps in final development, launching shortly.
         </span>
       </p>
     </header>
@@ -593,8 +593,64 @@
         </div>
       </article>
 
-      <!-- 3-7. Demos (Kept same) -->
-      <article class="project-card reveal" data-delay="2" data-category="wordpress">
+      <!-- 3. LIVE PROJECT · ST Barbershop -->
+      <article class="project-card reveal" data-delay="2" data-category="business" data-live="true">
+        <div class="project-card__media">
+          <a class="project-card__live-link" href="https://stbarbershops.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the live ST Barbershop website (opens in a new tab)">
+            <div class="project-thumb project-thumb--screenshot">
+              <img class="project-thumb__img" src="./Photos/p3ss1.png" alt="Screenshot of the ST Barbershop homepage showing the 'Look Sharp. Feel Confident.' hero and booking call to action" width="1280" height="800" loading="lazy" decoding="async">
+            </div>
+            <span class="project-card__overlay project-card__overlay--live">
+              View live site
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <span class="project-card__badge">Live</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Business Website</span>
+          <h3 class="project-card__title">ST Barbershop</h3>
+          <p class="project-card__desc">Appointment booking site for a premium barbershop in Bengaluru — service menu, live slot availability, and a six-step booking flow that reserves the slot for 10 minutes and confirms over WhatsApp. Customers walk in exactly on time, no waiting.</p>
+          <ul class="project-card__tags" aria-label="Project highlights">
+            <li>Real-time slots</li>
+            <li>Zero wait time</li>
+            <li>WhatsApp confirmation</li>
+            <li>6-step booking</li>
+          </ul>
+          <a class="project-card__link project-card__link--live" href="https://stbarbershops.netlify.app/" target="_blank" rel="noopener noreferrer">
+            Visit live site
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. COMING SOON · Salon & Beauty Parlour Manager -->
+      <article class="project-card reveal" data-delay="3" data-category="webapp" data-coming-soon="true">
+        <div class="project-card__media">
+          <div class="project-slider project-slider--soon">
+            <img class="project-thumb__img slide" src="./Photos/s4ss1.png" alt="Salon booking app customer view showing barber selection and available appointment slots" loading="lazy">
+            <img class="project-thumb__img slide" src="./Photos/s4ss2.png" alt="Salon admin dashboard showing barber management and availability settings" loading="lazy">
+            <img class="project-thumb__img slide" src="./Photos/s4ss3.png" alt="Salon sales and earnings dashboard showing per-barber revenue totals" loading="lazy">
+          </div>
+          <span class="project-card__overlay project-card__overlay--soon">Preview only</span>
+          <span class="project-card__badge project-card__badge--soon">Coming soon</span>
+        </div>
+        <div class="project-card__body">
+          <span class="project-card__cat">Web Application</span>
+          <h3 class="project-card__title">Salon &amp; Beauty Parlour Manager</h3>
+          <p class="project-card__desc">Multi-barber salon platform with a customer-facing booking flow and an admin panel. Customers pick their favourite barber and a free slot; admins add barbers and services, set each barber's availability, and track sales, per-barber earnings and total revenue.</p>
+          <ul class="project-card__tags" aria-label="Project highlights">
+            <li>Admin panel</li>
+            <li>Barber availability</li>
+            <li>Sales &amp; earnings</li>
+            <li>Favourite barber</li>
+          </ul>
+          <span class="project-card__link" aria-disabled="true">Launching soon — no live link yet</span>
+        </div>
+      </article>
+
+      <!-- 5-9. Demos (Kept same) -->
+      <article class="project-card reveal" data-delay="4" data-category="wordpress">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--wordpress" aria-hidden="true">
             <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-blog.build</span></div>
@@ -610,7 +666,7 @@
         </div>
       </article>
 
-      <article class="project-card reveal" data-delay="3" data-category="ecommerce">
+      <article class="project-card reveal" data-delay="5" data-category="ecommerce">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--ecommerce" aria-hidden="true">
             <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-store.build</span></div>
@@ -626,7 +682,7 @@
         </div>
       </article>
 
-      <article class="project-card reveal" data-delay="4" data-category="webapp">
+      <article class="project-card reveal" data-delay="6" data-category="webapp">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--webapp" aria-hidden="true">
             <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-dashboard.build</span></div>
@@ -642,7 +698,7 @@
         </div>
       </article>
 
-      <article class="project-card reveal" data-delay="5" data-category="mobile">
+      <article class="project-card reveal" data-delay="7" data-category="mobile">
         <div class="project-card__media">
           <div class="project-thumb project-thumb--mobile" aria-hidden="true">
             <div class="thumb-phone"><div class="thumb-notch"></div><div class="thumb-phone-body"><div class="thumb-phone-line"></div><div class="thumb-phone-line short"></div><div class="thumb-phone-card"></div><div class="thumb-phone-btn"></div></div></div>
@@ -657,21 +713,6 @@
         </div>
       </article>
 
-      <article class="project-card reveal" data-delay="6" data-category="business">
-        <div class="project-card__media">
-          <div class="project-thumb project-thumb--business-alt" aria-hidden="true">
-            <div class="thumb-bar"><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-dot"></span><span class="thumb-url">demo-agency.build</span></div>
-            <div class="thumb-body"><div class="thumb-hero-alt"></div><div class="thumb-line"></div><div class="thumb-line short"></div><div class="thumb-row"><div class="thumb-tile"></div><div class="thumb-tile"></div></div></div>
-          </div>
-          <span class="project-card__overlay">Demo preview</span>
-        </div>
-        <div class="project-card__body">
-          <span class="project-card__cat">Business Website</span>
-          <h3 class="project-card__title">Demo · Consultant Landing</h3>
-          <p class="project-card__desc">One-page consultant site with services, testimonials and a multi-step contact form concept.</p>
-          <span class="project-card__link" aria-disabled="true">Demo — no live link</span>
-        </div>
-      </article>
     </div>
 
     <div class="portfolio__cta reveal">
